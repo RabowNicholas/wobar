@@ -1,7 +1,7 @@
 ---
 title: Blender Build Log
 version: 1.1
-last_updated: 2026-11-16
+last_updated: 2026-12-05
 status: live
 scope: The feedback loop for Claude-driven Blender work over the `blender` MCP server. Holds the rig facts, every confirmed failure with its corrected pattern, reusable patterns that worked, and one entry per build session. Read before any Blender action. One file on purpose — split it (rules / debug log / log, as TD did) only when it gets too long to read at session start.
 dependencies: [[working/BLENDER_COURSE]] · [[working/WOBAR_VISUAL_RESET]]
@@ -15,7 +15,7 @@ Read §1–§3 before touching Blender. Append to §2–§4 at the end of any se
 
 ## 1. Rig and rules
 
-**Rig (verified 2026-10-12, this is the M1 Max):** Blender **5.2** (5.2.2 on 2026-11-09) at `/Applications/Blender.app` · M1 Max, 32 GB · EEVEE for the HOHLWEG piece · user add-ons at `~/Library/Application Support/Blender/5.2/scripts/addons/`. The other machine has 4.5.3 at that same path and 5.2 at `Blender 5.2.app`: check `--version` before any headless run ([[reference/blender_library/BLENDER_FOOTGUNS]] V-1). Confirmed failures from the Everyday / MAKYO / kit work on the other machine are in FOOTGUNS V-1 – V-15, not here.
+**Rig (verified 2026-10-12, this is the M1 Max):** Blender **5.2** (5.2.2 on 2026-11-09) at `/Applications/Blender.app` · M1 Max, 32 GB · EEVEE for the HOHLWEG piece · user add-ons at `~/Library/Application Support/Blender/5.2/scripts/addons/`. The other machine (MacBook Pro, 16 GB) has 5.2.3 at `/Applications/Blender 5.2.app` and, as of 2026-12-04, no `Blender.app` at all (it used to hold 4.5.3): check `--version` before any headless run ([[reference/blender_library/BLENDER_FOOTGUNS]] V-1). Confirmed failures from the Everyday / MAKYO / kit work on the other machine are in FOOTGUNS V-1 – V-15, not here.
 
 **MCP:** `mcp-for-blender` 2.1.9 (ahujasid), user scope, launched by Claude Code as `uvx mcp-for-blender` with `DISABLE_TELEMETRY=true`. Add-on file is `blender_mcp.py`, listed in Preferences as **Interface: MCP for Blender**. Socket on `localhost:9876`, no auth. Only works while Blender is open with the server started (N panel → MCP for Blender tab).
 
@@ -98,6 +98,10 @@ Real failures from real sessions only. Check this before acting; if the planned 
 | 2026-11-15 | Faded the end to black on the lamp only | Frame mean stayed 41: the Sun lamp and the HDRI coat-sky emission are separate light paths | Key every light path (lamps, emission-faked reflections) off one fade value | look |
 | 2026-11-15 | Melt drop (radius ↓, lumps ↑) with a fixed camera offset | Camera passed through the wall (min 0.019 m) | Soft radius floor `0.5(r + Rmin + sqrt((r-Rmin)^2 + eps^2))` + ease the camera offset toward centre in the section; re-run the full-song clearance scan (min 0.59 m) | geo-nodes |
 | 2026-11-15 | Water-slide camera with gravity/pendulum rider | Wall within 0.10 m in the break | Per-section offset cap (off_break 0.45) and clearance scan after every camera change | camera |
+| 2026-12-04 | Ran the numpy acid post as 4 parallel chunks while the 4K EEVEE render was still going (TILT) | Memory thrash on the 16 GB MacBook: each CPU acid process holds ~5.5 GB at 3840², the run crawled and was stopped after 2 h 50 m | Never run CPU post alongside a render on the 16 GB machine; render-only first, post after. Better: the GPU post (§3), ~1 GB per process | post |
+| 2026-12-04 | Told Nick "this Mac has no Blender" because the resume script couldn't find `/Applications/Blender.app` and `mdfind` returned nothing | The MacBook has it as `/Applications/Blender 5.2.app`; Spotlight doesn't index it. The machine Claude was on *was* the MacBook | Before claiming which machine / what's installed: `scutil --get ComputerName` + `ls -d /Applications/Blender*.app`. Pass `BLENDER=".../Blender 5.2.app/Contents/MacOS/Blender"` to scripts | rig |
+| 2026-12-04 | Called `/opt/homebrew/bin/python3` in a new script on the MacBook | Not present there (ffmpeg is at `/opt/homebrew/bin`, Python is the python.org 3.10 framework build); the script died at the last step | Don't copy the M1 Max's Python path; use `python3` from PATH or the venv (`~/tools/tilt_gpu_venv/bin/python`) and test the script end to end on a few frames | rig |
+| 2026-12-04 | Trusted `caffeinate -dims` to keep an overnight render alive | The MacBook hibernated at 2 % battery (charger off) and slept on lid close: one frame took 21 min, then it resumed on wake | caffeinate does not override lid-close sleep on battery or low-battery hibernate. Charger in, lid open. Diagnose stalls with `pmset -g log \| grep -E " (Sleep\|Wake) "` and the sample timestamps in `render.log` | render |
 
 ## 3. Patterns that worked
 
@@ -276,7 +280,26 @@ Reusable snippets and recipes, proven in a session. Keep each short; put long sc
   - **Realistic breaking = the pieces come from the object** (2026-11-03, `makyo_mirror_fracture.py`, `makyo_kick_fracture.py`): pre-cut the real outline along one glass pattern (radials from an impact + broken rings; convex cells clipped against the convex outline with Sutherland-Hodgman), draw the intro cracks on exactly those seams, and on the break swap in the object's own pieces in place (FracTable / FracVariants point clouds + Sample Index; Collection Info with Separate Children orders children by natural name sort). Motion: short creep along the cracks, burst from the impact with a delay growing with distance, small pieces nearest fastest. A swap-in of random kit pieces from the centre read as fake (Nick: "the lighting doesnt feel super realistic"; then "i want the breaking to feel realistic").
   - **Painted glow on fragments reads fake; real light reads real:** drop per-instance emission, flash a small (1 m) area light behind the camera on the kick. A 6 m disc filled whole near faces with flat colour and showed as a disc in the intact mirror.
 
+- **GPU post-processing with torch MPS (2026-12-05, TILT, `scripts/blender/tilt/acid_post_gpu.py`, `meltdown_post_gpu.py`).** Per-pixel numpy post (warps, bilinear resamples, tracer history, blurs) ports line-for-line to PyTorch on the Apple GPU. Measured at 3840², 40-frame tests vs the CPU version on the same frames:
+  - **Acid:** 8.2–9.1 → 1.3–1.4 s/f with Blender rendering alongside, **0.7 s/f** on a free machine; memory 5.4–5.8 → 1.0–1.1 GB. Output mean |Δ| 0.2–0.3/255, PSNR 50–55 dB, max 14/255 on rare halo pixels; the side-by-side is identical by eye.
+  - **Meltdown feedback:** 3.2 → 0.18 s/f, max |Δ| 1/255.
+  - **One process per section, no chunks:** tracer / afterimage / feedback history runs continuously, so there are no preroll seams.
+  - **Recipe:** venv `~/tools/tilt_gpu_venv` (`uv venv` + `uv pip install torch numpy pillow`). Bilinear = clamp, floor, flat index `y0*W+x0` and gather 4 neighbours from an `(H*W, C)` view. PIL `GaussianBlur` = separable Gaussian conv (sigma = radius) with PIL's uint8 quantise before and after kept, so levels match. Tracer history in fp16. PNG read/write on thread pools (prefetch 4, `compress_level=1`) so the GPU never waits on the drive.
+  - **Verify every port:** `acid_gpu_test.sh <section> <b0> <first> <n>` runs both versions on the same frames and prints per-frame mean / p99.9 / max / PSNR, plus a side-by-side and a ×16 diff image.
+- **Full TILT post on the 16 GB MacBook = 1 h 20 m (2026-12-05, `final_post_gpu.sh`).** 4,680 acid frames, 926 feedback frames, 5,452 encodes, assembly. GPU steps run serially, one section at a time; the CPU encodes (crop → CRT → ProRes 16:9 and 9:16) are serialised in a background chain that overlaps the GPU work. Each step is resumable: a full frame count or a `.done` marker skips it. The old CPU estimate was 12–24 h.
+- **ffmpeg CRT chain cost at 4K, machine free:** 16:9 3840×2160 ProRes 422 HQ 0.40 s/f; 9:16 1080×1920 0.13 s/f. Boot's 70 min encode on 12-03 was slow only because the render was running alongside. Encoding is not the bottleneck.
+- **Partial full-length preview mid-render (`preview_540_partial.sh`):** encode the final raw frames done so far at 540p and fill the rest from the last full preview, cut at the bar-exact time (`(b0-1)*240/140 + n/30` s), with master audio. ~3 min for 5,000 4K frames. Raw = no acid / CRT, so say so when showing it.
+- **Checking a long headless render:** `progress.txt` (section starts and ends) → frame count and newest frame mtime per section → the tail of `render.log` (a sample line with a long gap = stall) → `pmset -g log` for sleep / wake → `pmset -g batt`. Resume scripts must delete zero-byte placeholder frames first (`use_placeholder` leaves one for the frame in flight).
+
 ## 4. Session log
+
+### 2026-12-04 → 05 - TILT: 4K final render finished, post moved to the GPU, masters delivered
+Build history (12-02 → 12-04: maze, realism blends, acid look, final_4k.sh) happened in other sessions and is not logged here; scripts are now copied into `scripts/blender/tilt/`, the working set and renders are on the `music` drive (`/Volumes/music/blender/tilt_motion_01`, `tilt_maze_renders/final`).
+- **Render:** 3840² EEVEE, 32 samples, 7,098 frames over 7 sections, resumable PNG sequences. It survived a drive move between machines, a low-battery hibernation and a full internal disk; it finished 12-05 11:57 on the MacBook. Steady speed was 23–33 s/f.
+- **Post:** CPU acid had been deferred after a memory thrash. It was ported to the GPU and verified against the CPU version, along with the meltdown feedback, and the whole post ran in 1 h 20 m (§3).
+- **Delivered** in `tilt_maze_renders/final/`: `TILT_visualizer_master_prores.mov` (3840×2160 ProRes 422 HQ, 24-bit audio, 24 GB), `TILT_visualizer_4k_horizontal.mp4` (H.264, 1.7 GB), `TILT_visualizer_1080_vertical.mp4` (613 MB); 7,097 frames, 236.57 s. Nick on the master: "this is fucking amazing."
+- Intermediate acid and feedback frames (~135 GB) are still on the drive; they regenerate in ~1 h with `final_post_gpu.sh`.
+
 
 ### 2026-11-14 → 16 - STILL TIPPIN: look v5 locked (`still_tippin_song_v5.blend`)
 Case file: [[reference/blender_cases/STILL_TIPPIN]] (look, motion decisions, rejected directions).
