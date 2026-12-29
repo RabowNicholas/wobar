@@ -1,6 +1,6 @@
 ---
 title: Wobar Brand v3 — draft
-version: 0.3 (+ 2026-12-29 brain dump: fun first, green with overload color, Nick at the controls; + the TILT / Everyday test)
+version: 0.4 (+ 2026-12-29 brain dump: fun first, phosphor green throughout with accents per song, Nick at the controls; + the TILT / Everyday test)
 created: 2026-12-26
 last_updated: 2026-12-29
 status: draft — NOT governing. reference/WOBAR_BRAND.md v2.4 stays in force until Nick replaces it
@@ -41,7 +41,7 @@ Weird and bouncy. A broken machine: squelchy, sub-forward, super loose drums, we
 
 Super clean, super simple. Computer chips, circuit boards, wires, code, hackers. Both real and rendered.
 
-**Color shows the state of the system.** Phosphor green on black is the system running. Other colors leak in when it overloads and gives way to whatever else is there. Green replaces purple as the lead.
+**Phosphor green is the main color, always.** It's the focus throughout everything, on black. Other colors come in and out as accents, chosen by the song or by certain moments in it. Green replaces purple as the lead.
 
 **The mark** stays: two broken circles.
 
@@ -73,6 +73,5 @@ Portal · mirror · shadow work as a message · anything spiritual or about the 
 ## Open
 
 - **Vocabulary, not decided.** Proposed: keep the daemon, localhost, root access, the terminal. Drop MIRROR (the SMS keyword), Wanderer, the Ether, the Passage, glimpses.
-- **TILT's calm state.** Not confirmed that its base color is green. The color rule leans on it.
 - **The mark's meaning.** Proposed, not confirmed: two layers that don't line up, with the gaps as the thin spots.
 - **If this replaces v2.4,** WORLD, GRAMMAR, COPY, FRAMEWORK, EMOTIONAL_REGISTER and VISUAL_RESET all build on the old core and need a pass.
