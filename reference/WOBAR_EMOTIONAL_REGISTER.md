@@ -7,6 +7,9 @@ scope: The emotional identity of each act and cusp. Used as the on-brand check d
 dependencies: [[WOBAR_FRAMEWORK]], [[WOBAR_BRAND]]
 ---
 
+> ### ⚠ WOBAR_BRAND v3 wins — 2026-12-29
+> This doc was built on the old brand and has not been rewritten yet. Where it disagrees with [[reference/WOBAR_BRAND]] v3, **v3 wins.** The 5 Acts are loosening into a feel, not a rigid structure. Portal, mirror and psyche framing is out.
+
 # WOBAR EMOTIONAL REGISTER
 
 The on-brand check oracle.

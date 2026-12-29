@@ -9,6 +9,9 @@ dependencies: [[WOBAR_GRAMMAR]], [[WOBAR_WORLD]], [[WOBAR_EMOTIONAL_REGISTER]], 
 supersedes: the corridor spine (this file's v0.1/v0.2 — full text in git history, e.g. `git show 1b7afaa:working/WOBAR_VISUAL_RESET.md`)
 ---
 
+> ### ⚠ WOBAR_BRAND v3 wins — 2026-12-29
+> This doc was built on the old brand and has not been rewritten yet. Where it disagrees with [[reference/WOBAR_BRAND]] v3, **v3 wins.** Phosphor green on black is the main color, always, with accents per song. Hardware, wires and code are the look, so rules here against green-forward color or recognizable objects do not hold.
+
 # WOBAR VISUAL DESIGN SYSTEM — THE WIREFRAME-VOID WORLD
 
 > **Derives from `[[WOBAR_GRAMMAR]]`.** The visual is one surface of one world (with

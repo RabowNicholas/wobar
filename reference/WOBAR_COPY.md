@@ -8,6 +8,9 @@ dependencies: [[WOBAR_GRAMMAR]], [[WOBAR_WORLD]], [[WOBAR_EMOTIONAL_REGISTER]], 
 supersedes: WOBAR_COPY v1.1 (2026-06-10 — predated the cosmology; full text in git history)
 ---
 
+> ### ⚠ WOBAR_BRAND v3 wins — 2026-12-29
+> This doc was built on the old brand and has not been rewritten yet. Where it disagrees with [[reference/WOBAR_BRAND]] v3, **v3 wins.** The mirror spine and the spiritual or psyche language are out. Few or no words is the default.
+
 # WOBAR COPY STANDARDS
 
 v1.1 predated the world it serves — locked before the cosmology, the lexicon, the void

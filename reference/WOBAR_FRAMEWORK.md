@@ -7,6 +7,9 @@ scope: 5-Act Portal Framework only. Act definitions, percentages, non-negotiable
 dependencies: [[WOBAR_BRAND]]
 ---
 
+> ### ⚠ WOBAR_BRAND v3 wins — 2026-12-29
+> This doc was built on the old brand and has not been rewritten yet. Where it disagrees with [[reference/WOBAR_BRAND]] v3, **v3 wins.** The 5 Acts are loosening into a feel for how a set moves, not a rigid structure. "Portal" is out.
+
 # 5-ACT PORTAL FRAMEWORK
 
 A therapeutic bass music structure mapping electronic music performance to authentic shadow work methodology.

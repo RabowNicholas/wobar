@@ -1,7 +1,7 @@
 ---
 title: Wobar Active — current context
 version: 3.8 (+ Everyday — the first Blender full-song piece built with Claude, visual rules restructured — 2026-11-09; on top of v3.7's MAKYO — Act 3 original named, cover graded with the new Rust preset — 2026-11-03; on top of v3.6's skid — Act 4 original named, cover built in the macro mode, Purple preset first used — 2026-10-12; on top of v3.5's HOHLWEG track art — per-track macro material set opened, ATEM concept pivoted to "strips you down to your core" — 2026-08-28, reconciled into this line 2026-09-04 after a cross-machine sync gap; on top of v3.4's HOHLWEG cover — the composite system's first build, confirmed as brand visual direction — 2026-08-20; + landscape footage sourcing thread opened — 2026-08-22; + first SAMPLES I'LL NEVER GET CLEARED cover in production, two named grade presets, brand-checked — 2026-08-27; + Brand Foundation rebuilt via the Chris Alba lens, WOBAR.lite formalized as the first Era, Obscura retired, Terminal Rebuild's dead code removed and raw event logging shipped live, a silent DB-client bug found and fixed — 2026-09-01)
-last_updated: 2026-11-16
+last_updated: 2026-12-29
 status: live
 scope: The current state of every live thread — what it is, where it stands, and what is genuinely unresolved. **Context, not a task tracker.** Nick tracks his own work; this file exists so a session can start already knowing the state of the world. Decisions and their reasoning live in the governing docs; history lives in git and [[working/WOBAR_SESSION_LOG]].
 dependencies: [[WOBAR_CONTEXT]]
@@ -266,16 +266,16 @@ Live paths: `menu` (aliases `help`/`?`/`look`/`ls`) · `listen` · `poem` · `wa
 
 **Open:** §1 ground-truth placement (in-file vs Nick-eyes-only, now the cosmology is deeper) · the first **void poem** and first **Passage**, both untested voice · when the doc leaves draft. ~~eras flagged as a mechanic and not formalised~~ **Formalized 2026-09-01 — WOBAR.lite is the first era; Obscura retired into it. See working/WOBAR_LITE.md and working/WOBAR_BRAND_AUDIT.md.**
 
-### Brand Foundation — rebuilt via the Chris Alba lens, 2026-09-01
-**State: `reference/WOBAR_BRAND.md` rewritten top to bottom (v2.3), locked. One open follow-up outside this repo.**
+### Brand Foundation — replaced whole, 2026-12-29
+**State: [[reference/WOBAR_BRAND]] v3.0 is official. The docs built on the old brand are not rewritten yet.**
 
-The full Alba-method audit — enemy, archetype, origin, superpower, plot — plus a cold-read pass that fixed real seams (duplicated Mission/Manifesto, redundant beliefs, wrong section order, three of the audit's strongest findings living nowhere the doc itself pointed to) is complete and migrated. Full reasoning and every fact-check: [[working/WOBAR_BRAND_AUDIT]].
+Music and visuals you get lost in, phosphor green on black, hardware and code, a broken-machine sound in mixes that flow. Portal, mirror, shadow work as a message, the three versions and purple are out. [[working/WOBAR_BRAND_AUDIT]] explains the version this replaced.
 
-**What changed:** new enemy (**rushed tension and release**, scale-invariant — track/set/record/career), belief system 8→9 (three repaired, two cut, two added — `earned, not given` and `not everybody's cup of tea`, one new belief replacing the weakest original), archetype **Magician 80% / Creator 20%** replaces Magician/Sage, plus new Origin Story, Superpower (`idea → action → results decide`), Plot (Quest 80/Monster 20), a `What Wobar Refuses` section, The Mark, Campaigns As Scenes (HOHLWEG as the proof), and a closing `Quick Use` — the two-sentence overview and seven-question self-check, both meant to actually get run against real decisions, not just read once.
-
-**Ripple fixed the same day:** `WORLD.md` (archetype-vs-voice-register cross-refs, synchronicity removed from §6 doctrine), `WOBAR_OBSCURA.md` (retired — see below), `WOBAR_COPY.md` (label swap, reversed-message rule re-anchored off the cut belief).
-
-**Open — genuinely outside this session's reach:** the deployed wander pool (`wobar-landing-page/components/terminal/content.ts`) has two live fragments built around **synchronicity** (now cut) and one that happens to already fit the new belief 5 without changes. **No fragments exist yet for the two new beliefs.** Writing them is a gated process (`skills/wobar-wander-writer`), not something to improvise — flagging so it isn't lost, not attempting it here.
+**Open:**
+- **Six docs still teach the old brand:** WORLD, GRAMMAR, COPY, FRAMEWORK, EMOTIONAL_REGISTER, VISUAL_RESET. Each carries a note that v3 wins.
+- **Three more hold purple-led palettes or old-brand checks, with no note:** WOBAR_TD_REFERENCE §4, WOBAR_GLSL_PATTERNS, and the `wobar-brand-check` skill.
+- **Live wander fragments** on wobar.music were written for the old beliefs. Separate repo.
+- **Nature made of circuitry.** Nick loves the idea but wants to prove it out first: it reads as more world-based than his music, which is more experimental.
 
 ### WOBAR.lite — the first formalized Era
 **State: defined, working, not locked.** [[working/WOBAR_LITE]] — the softer, more emotional side of the project: Acts 1 and 5 of the 5-Act framework, isolated, without the confrontational middle. 80–120 BPM, organic instead of hypnotic and structured. Same audience as core Wobar, different room/night. The enemy still applies — Nick's own words, "actually the reason for this to exist."

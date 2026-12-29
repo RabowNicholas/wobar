@@ -8,6 +8,9 @@ dependencies: [[WOBAR_WORLD]], [[WOBAR_BRAND]], [[WOBAR_FRAMEWORK]]
 derived_by: [[WOBAR_VISUAL_RESET]], [[WOBAR_COPY]], [[WOBAR_SONIC]]
 ---
 
+> ### ⚠ WOBAR_BRAND v3 wins — 2026-12-29
+> This doc was built on the old brand and has not been rewritten yet. Where it disagrees with [[reference/WOBAR_BRAND]] v3, **v3 wins.** The mirror principle and the three-version engine are out.
+
 # WOBAR GRAMMAR — ONE WORLD, THREE SURFACES
 
 The world had three modality docs — visual, copy, sound — each deriving from WORLD

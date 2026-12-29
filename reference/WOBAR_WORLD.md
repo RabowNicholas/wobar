@@ -8,6 +8,9 @@ dependencies: [[WOBAR_BRAND]], [[WOBAR_COPY]], [[WOBAR_EMOTIONAL_REGISTER]], [[W
 sources: World-building research pass 2026-07-02 (Sleep Token, Ghost, Tyler the Creator, Gorillaz/iamamiwhoami/BMTH, Of The Trees) + personal excavation interview with Nick (same date).
 ---
 
+> ### ⚠ WOBAR_BRAND v3 wins — 2026-12-29
+> This doc was built on the old brand and has not been rewritten yet. Where it disagrees with [[reference/WOBAR_BRAND]] v3, **v3 wins.** The portal, the mirror, the three versions, the doctrine and most of the lexicon are out.
+
 # WOBAR WORLD MECHANICS
 
 > The visual world is what people see. This is what makes them believe.
