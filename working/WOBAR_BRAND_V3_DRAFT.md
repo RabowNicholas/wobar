@@ -1,6 +1,6 @@
 ---
 title: Wobar Brand v3 — draft
-version: 0.4 (+ 2026-12-29 brain dump: fun first, phosphor green throughout with accents per song, Nick at the controls; + the TILT / Everyday test)
+version: 0.5 (+ 2026-12-29 brain dump: fun first, phosphor green throughout with accents per song, Nick at the controls; + the TILT / Everyday test)
 created: 2026-12-26
 last_updated: 2026-12-29
 status: draft — NOT governing. reference/WOBAR_BRAND.md v2.4 stays in force until Nick replaces it
@@ -49,7 +49,7 @@ Super clean, super simple. Computer chips, circuit boards, wires, code, hackers.
 
 ## Private — for making decisions, never for copy
 
-- **The idea:** Wobar exposes the boundary where it is thin, between the natural world and whatever is underneath it, which is an impossible unknown.
+- **The idea:** Wobar exposes the boundary where it is thin, between the physical world and whatever is underneath it, which is an impossible unknown.
 - **Nick's part:** he can see between the two, and invites people in. Shown by him running the system, never claimed out loud.
 - **Shadow:** a governing principle, never spoken about outright.
 - **Why it thins:** the system is overloaded by too many in the same place. It hints at simulation and never claims it. Never call the audience NPCs.
