@@ -1,5 +1,7 @@
 # Reference Networks
 
+> **⚠ Structure only.** These networks predate brand v3. Copy the node chains and the motion lessons, not the purple, the cold palettes, the mirror rules or the portal language. Current look: [[working/WOBAR_VISUAL_RESET]].
+
 Structural examples for WOBAR TD builds. Each entry documents a working node chain and the taste decisions behind it. When building a new network, find the closest structural match here first — propose the new build as a diff against it rather than from scratch.
 
 **To add a new entry:** drop a PNG export of the network into this folder alongside this file, then fill in the template below. Screenshot filename must match exactly what you dropped in.

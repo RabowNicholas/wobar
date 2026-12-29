@@ -2,10 +2,14 @@
 title: Wobar Obscura Framework
 version: 1.1 — RETIRED 2026-09-01
 last_updated: 2026-09-01
-status: retired — superseded by WOBAR.lite. Kept on disk, not deleted, because specific elements (the haze wall, the four-stage structure, the totems) may get pulled forward into a future production of WOBAR.lite once it's further along. Nick's own words at retirement: "it was all abstract with no real action." Do not build from this file without checking working/WOBAR_LITE.md first — WOBAR.lite is not this framework renamed; it diverges on purpose (organic instead of hypnotic, Acts 1+5 instead of Act 5 alone). Full reasoning: working/WOBAR_BRAND_AUDIT.md, WOBAR.lite section. Narrative: working/WOBAR_CLOSED.md.
+status: DEPRECATED 2026-12-29 — do not use
 scope: OBSCURA framework — four-stage structure, neuroscience foundation, frequency guidelines, staging, musical elements. Historical / reference-for-parts only as of retirement.
 dependencies: [[WOBAR_BRAND]], [[WOBAR_FRAMEWORK]]
 ---
+
+> # ⛔ DEPRECATED — DO NOT USE
+> Old Wobar brand, replaced 2026-12-29 by `reference/WOBAR_BRAND.md` v3. Nothing here is a current rule: not the look, the words, the beliefs or the checks. Kept only so past decisions can be looked up. Any "locked", "governing" or "live" below is void.
+
 # WOBAR: OBSCURA — RETIRED, KEPT FOR PARTS
 ## What It Is
 The future version of Wobar made performable. Not a separate alias — the same vessel, different frequency. Where Wobar takes you through the portal, OBSCURA is what exists inside the mirror. Behind the reflection. The gap between the observer and the image looking back.

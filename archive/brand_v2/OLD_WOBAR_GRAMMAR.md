@@ -2,14 +2,14 @@
 title: Wobar Grammar — one world, three surfaces
 version: 1.0
 last_updated: 2026-07-21
-status: live — governing (the shared root beneath visual, copy, and sound)
+status: DEPRECATED 2026-12-29 — do not use
 scope: The cross-modal grammar of the Wobar world. Sound, image, and word are not three doctrines — they are one grammar with three surfaces. This file states the shared laws; VISUAL_RESET, COPY, and SONIC derive from it. Written to close the disjoint where the three modality docs each derived from WORLD independently and never from each other.
 dependencies: [[WOBAR_WORLD]], [[WOBAR_BRAND]], [[WOBAR_FRAMEWORK]]
 derived_by: [[WOBAR_VISUAL_RESET]], [[WOBAR_COPY]], [[WOBAR_SONIC]]
 ---
 
-> ### ⚠ WOBAR_BRAND v3 wins — 2026-12-29
-> This doc was built on the old brand and has not been rewritten yet. Where it disagrees with [[reference/WOBAR_BRAND]] v3, **v3 wins.** The mirror principle and the three-version engine are out.
+> # ⛔ DEPRECATED — DO NOT USE
+> Old Wobar brand, replaced 2026-12-29 by `reference/WOBAR_BRAND.md` v3. Nothing here is a current rule: not the look, the words, the beliefs or the checks. Kept only so past decisions can be looked up. Any "locked", "governing" or "live" below is void.
 
 # WOBAR GRAMMAR — ONE WORLD, THREE SURFACES
 

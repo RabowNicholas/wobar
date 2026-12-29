@@ -4,8 +4,10 @@ version: 1.1 (+ Act 3 reclassification, 2026-08-15)
 last_updated: 2026-08-15
 status: live
 scope: How continuous descent is produced and sustained across the whole of ABGRUND (track 2 of the HOHLWEG EP). The mechanism, why it is built at four rates instead of one, the harmonic condition, and the tools. Technique here is reusable; the arrangement decisions are track-specific. **Act mapping is owned by [[working/HOHLWEG_EP]], not this file.**
-dependencies: [[working/HOHLWEG_EP]], [[reference/WOBAR_EMOTIONAL_REGISTER]], [[reference/WOBAR_GRAMMAR]], [[reference/WOBAR_FRAMEWORK]]
+dependencies: [[working/HOHLWEG_EP]], [[reference/WOBAR_FRAMEWORK]]
 ---
+
+> **⚠ Written under the old brand.** The belief, portal, mirror and world language here records how this piece was made. It isn't a rule for new work: see [[reference/WOBAR_BRAND]]. Old docs it cites are in `archive/brand_v2/`.
 
 # ABGRUND — THE FALLING SYSTEM
 

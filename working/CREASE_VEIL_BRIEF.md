@@ -6,8 +6,10 @@ status: vision locked, pre-build
 act: 3 (ENCOUNTER)
 song: crease
 distinct_from: crease_sa / sa_1 (Rorschach attractor — different piece for same song)
-dependencies: [[WOBAR_EMOTIONAL_REGISTER]], [[WOBAR_ACTIVE]]
+dependencies: [[WOBAR_ACTIVE]]
 ---
+
+> **⚠ Written under the old brand.** The belief, portal, mirror and world language here records how this piece was made. It isn't a rule for new work: see [[reference/WOBAR_BRAND]]. Old docs it cites are in `archive/brand_v2/`.
 
 # CREASE — Veil Visualizer (Act 3, ENCOUNTER)
 

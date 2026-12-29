@@ -157,11 +157,11 @@ r = analyze()
 
 ## 3. Visual Primitives — Vocabulary {#primitives}
 
-These are reusable visual primitives, not act-locked requirements. Each one has a primary affinity (the act it was originally built for / where it tends to land), but cross-act use is fine when it serves the moment. The act's emotional register from `WOBAR_FRAMEWORK.md` does the steering — these are the parts you reach for.
+These are reusable visual primitives, not act-locked requirements. Each one has a primary affinity (the act it was originally built for / where it tends to land), but cross-act use is fine when it serves the moment. How each part should feel is in `WOBAR_FRAMEWORK.md`. **These were built for the old look**, so use the technique and recolor to phosphor green. The world is hardware, wires and code ([[working/WOBAR_VISUAL_RESET]]).
 
 ### CIRCLE / VIGNETTE
 
-**Affinity:** Act 1 / Act 5 (threshold, return). **Reads as:** breath, holding, mirror frame, the eye, recognition.
+**Affinity:** Act 1 / Act 5 (threshold, return). **Reads as:** breath, holding.
 
 Build (Multiply mask method):
 1. **Circle TOP** — `radius` 0.45 (Fraction), `softness` 0.25–0.4, fill white, bg black
@@ -175,13 +175,11 @@ Audio-reactive breath (when wanted):
 - **LFO CHOP** (Sine, 1.0–1.33Hz for 60–80 BPM) → Math CHOP (0–1 → 0.35–0.55) → Export to `circle1/radiusx` + `circle1/radiusy`
 - Sub-bass Analyze → Lag (0.3s) → Export to `radius` and `softness`
 
-When a circle returns later in the journey, the visual callback is intentional — same shape, different emotional weight from the surrounding music.
-
 ---
 
 ### INWARD SPIRAL
 
-**Affinity:** Act 2 (descension, pull). **Reads as:** something deepening, audio tightening the form, recursive recognition.
+**Affinity:** Act 2 (descension, pull). **Reads as:** something deepening, audio tightening the form.
 
 Core feedback loop:
 ```
@@ -206,9 +204,9 @@ Depth illusion: **Displace TOP** with radial **Ramp TOP** (center white, edge bl
 
 ---
 
-### TUNNEL + IMPERFECT MIRROR
+### TUNNEL + SYMMETRY
 
-**Affinity:** Act 3 (encounter, confrontation). **Reads as:** infinite depth, the angle you can't normally reach, recognition under pressure. The mirror is **never perfect** — 85–90% symmetry with meaningful asymmetry is what makes it confrontational rather than decorative.
+**Affinity:** Act 3. **Reads as:** infinite depth, pressure. Symmetry can be perfect or partial (the old "never perfect" rule was dropped 2026-11-09); the partial version is below.
 
 Tunnel build: same as spiral but `scale` ~0.98, `rotate` 0–0.5°. Add new content at **edges** (use inverted Circle TOP as mask — `bgalpha` = 1, `fillalpha` = 0).
 
@@ -223,13 +221,11 @@ Glitch/stutter:
 
 Impossible geometry: Feedback → Transform (scale 0.95, rotate 3°) → Tile TOP (2×2 mirror) → Composite → back to Feedback. Creates fractal recursion.
 
-The encounter doesn't comfort. Whatever warmth shows up should disturb, not relieve.
-
 ---
 
 ### CHROMATIC ABERRATION (CA / RGB SPLIT)
 
-**Affinity:** Not act-locked. **Reads as:** nostalgic / VHS / aged-film / analog signal distortion — only when tuned muted. Rave-bright RGB rainbow is off-brand; subtle channel-bleed is on-brand.
+> **⛔ Killed 2026-11-06.** Invisible or gimmicky, and compression eats it. Don't use it or re-propose it. Kept so older networks can be read.
 
 TD has **no native chromatic-aberration TOP**. Manual chain (~7 ops):
 ```
@@ -265,7 +261,7 @@ Feedback TOP → Transform TOP (sx, sy = 1.02–1.05) → Level TOP (opacity 0.9
 Parameters:
 - Transform `sx`/`sy` = **1.02–1.05** (>1.0 = outward expansion)
 - Level opacity 0.90–0.97 (fast-fading trails for explosive feel)
-- HSV Adjust TOP in feedback chain with slight `hueoffset` per frame for color cycling — keep within the desaturated psychedelic range, no rainbow
+- HSV Adjust TOP in feedback chain with slight `hueoffset` per frame for color cycling — only when the song asks for an accent, no rainbow
 
 Audio peak triggering:
 ```
@@ -278,24 +274,37 @@ Analyze CHOP → Threshold (0.7–0.8) → Trigger (attack 0.01s, sustain 0.1s, 
 
 ## 4. Color System + Palette Values {#color}
 
-The palette is the **WOBAR desaturated psychedelic range**. Black and deep purple are the foundation; everything else — mauves, magentas, slates, oxidized organics, ambers, mirror metallics — is first-class alongside them, not rare. Muted 30–40% from full neon. Never pure neon, glowstick, candy, or safety colors.
+**Phosphor green on black, always** ([[reference/WOBAR_BRAND]]). Green leads no matter the act or energy level. Every other color below is an **accent**, chosen by the song or by a moment in it.
 
-### Foundation (always present)
+### Phosphor green (the lead)
+
+⚠ **Starting values, not a locked color.** Nick hasn't picked the exact green. `#33FF33` is a common stand-in for old terminal phosphor; the darker steps are the same hue scaled down.
+
+| Swatch | Hex | RGB (0–1) | Note |
+|--------|-----|-----------|------|
+| Phosphor | `#33FF33` | 0.200, 1.000, 0.200 | The lead |
+| Phosphor mid | `#1F991F` | 0.122, 0.600, 0.122 | Lines and traces at rest |
+| Phosphor dim | `#0F4D0F` | 0.059, 0.302, 0.059 | Afterglow, background detail |
+| Phosphor trace | `#051A05` | 0.020, 0.102, 0.020 | Lifted shadow |
+
+### Ground
 
 | Swatch | Hex | RGB (0–1) | Note |
 |--------|-----|-----------|------|
 | Black | `#000000` | 0.000, 0.000, 0.000 | True base |
-| Off-black (purple bias) | `#0E0813` | 0.055, 0.031, 0.075 | Where most "blacks" should sit — already psychedelic |
-| Charcoal mauve | `#1F1828` | 0.122, 0.094, 0.157 | Lifted-shadow grade for deep regions |
+| Off-black (purple bias) | `#0E0813` | 0.055, 0.031, 0.075 | Older pieces. Tints green footage, so prefer true black |
+| Charcoal mauve | `#1F1828` | 0.122, 0.094, 0.157 | Older pieces |
 
-### Purple spine
+**Everything from here down is accents.**
+
+### Purples (accent only, no longer the lead)
 
 | Swatch | Hex | RGB (0–1) | Note |
 |--------|-----|-----------|------|
 | Deep purple dark | `#190028` | 0.098, 0.000, 0.157 | Ramp anchor |
 | Deep purple mid | `#2D0546` | 0.176, 0.020, 0.275 | Ramp anchor |
 | Deep purple highlight | `#5A0F78` | 0.353, 0.059, 0.471 | Ramp anchor |
-| Wobar purple | `#6B2E87` | 0.420, 0.180, 0.529 | Primary brand purple |
+| Old Wobar purple | `#6B2E87` | 0.420, 0.180, 0.529 | The old lead. Accent only |
 
 ### Mauves & dusty violets
 
@@ -304,7 +313,7 @@ The palette is the **WOBAR desaturated psychedelic range**. Black and deep purpl
 | Plum | `#4D2540` | 0.302, 0.145, 0.251 | Deep desaturated wine |
 | Smoke mauve | `#8A6E94` | 0.541, 0.431, 0.580 | Faded lilac, organic |
 | Ash violet | `#6B5C7A` | 0.420, 0.361, 0.478 | Cooler, leans toward stone |
-| Dusty lavender | `#A085AE` | 0.627, 0.522, 0.682 | Highlight — never pure white |
+| Dusty lavender | `#A085AE` | 0.627, 0.522, 0.682 | Soft highlight |
 
 ### Magentas & dusty roses
 
@@ -342,7 +351,7 @@ The palette is the **WOBAR desaturated psychedelic range**. Black and deep purpl
 | Muted orange | `#C17A4E` | 0.757, 0.478, 0.306 | Broad warm |
 | Dusty coral | `#B47368` | 0.706, 0.451, 0.408 | Pinkish warm — bridges to magenta |
 
-### Mirror metallics (now first-class — gloss/metallic permitted)
+### Metals (solder, pins, plates)
 
 | Swatch | Hex | RGB (0–1) | Note |
 |--------|-----|-----------|------|
@@ -351,27 +360,26 @@ The palette is the **WOBAR desaturated psychedelic range**. Black and deep purpl
 | Bronze patina | `#5A5240` | 0.353, 0.322, 0.251 | Dimmer than copper |
 | Pewter | `#8E8E94` | 0.557, 0.557, 0.580 | Pale metallic, reads as light |
 
-### Pale / bone (highlights — no pure white ever)
+### Pale / bone
 
 | Swatch | Hex | RGB (0–1) | Note |
 |--------|-----|-----------|------|
 | Bone | `#C7BBA6` | 0.780, 0.733, 0.651 | Warm pale, tactile |
 | Ash | `#948C9E` | 0.580, 0.549, 0.620 | Cool pale with violet bias |
 
-### What's out (negative space)
+### What's out
 
-- Pure neon: `#FF00FF`, `#00FFFF`, `#00FF00`, `#FFFF00` — never
-- Glowstick / candy palettes (CMY-pop, electric pink, school-bus yellow)
-- Safety orange, lime green, sky-blue cyan, holographic foil rainbow
-- LED glow with the *hue* in the bright neon range. Glow may brighten the light, but the underlying hue stays in the palette.
+- Purple as the lead color.
+- Glowstick and candy palettes, holographic foil rainbow, several neons at once. **Phosphor green is the one bright color.**
+- Heavy bloom. Green can glow, but start low.
 
 ### Color-Grading Pipeline
 
-The old pipeline forced every visual to grayscale via `HSV Adjust (satmult=0.15)` then re-tinted through a purple ramp. **That mandate is dropped.** Two options now:
+Two options:
 
 **A) Render in palette directly** (preferred when you control the source colors — PBR materials, GLSL shaders using palette `vec3`s, instance colors). Skip the Lookup. Just grade with:
 ```
-[Source in palette] → Level TOP (16-bit float, blacklevel 0.05–0.08, gamma1 0.75–0.9, contrast 1.2–1.35, inhigh 0.85, outhigh 0.8 = no pure whites)
+[Source in palette] → Level TOP (16-bit float, blacklevel 0.05–0.08, gamma1 0.75–0.9, contrast 1.2–1.35)
 ```
 
 **B) Lookup-route a saturated/agnostic source through a Ramp** (use when the source is video / archive / any input not already in the palette, and you want to commit the scene to one color route). Build the Ramp from the swatch above:
@@ -379,24 +387,19 @@ The old pipeline forced every visual to grayscale via `HSV Adjust (satmult=0.15)
 [Source] → optional HSV Adjust (saturationmult 0.15 only here, when force-to-grayscale serves) → Level → Lookup TOP ← Ramp TOP (1024×1, Hermite, 16-bit float)
 ```
 
-The Ramp is no longer purple-by-default. Common Ramp routes:
-- **Purple monochrome** (`#000000` → `#190028` → `#2D0546` → `#5A0F78` → `#6B2E87`) — Act 1 / Act 5 / brand-anchor scenes
+Ramp routes:
+- **Phosphor (default)** (`#000000` → `#051A05` → `#0F4D0F` → `#1F991F` → `#33FF33`)
+
+Accent routes, for a moment or a song that asks for one:
+- **Purple** (`#000000` → `#190028` → `#2D0546` → `#5A0F78` → `#6B2E87`)
 - **Oxidized-rust route** (`#0E0813` → `#2D0546` → `#6F4E3A` → `#A6633D` → `#B89958`) — warmth without going neon
 - **Slate-mauve route** (`#000000` → `#1F1828` → `#3B4C73` → `#6B5C7A` → `#A085AE`) — twilight, cool-leaning psychedelic
-- **Patina route** (`#0E0813` → `#1E505A` → `#4D6149` → `#5C7470` → `#7A8A6F`) — alien organic, deep-sea
+- **Patina route** (`#0E0813` → `#1E505A` → `#4D6149` → `#5C7470` → `#7A8A6F`) — mossy teal. **Not the brand green**
 - Build new routes per scene as needed — anchored in the swatch.
 
-### Per-Act Color Affinities (suggestions, not rules)
+### Color and the acts
 
-Acts no longer have required/forbidden palettes. These are **starting points** — the act's emotional register pulls toward certain regions of the palette, but cross-borrowing is fine when it serves the moment.
-
-| Act | Emotional register | Pulls toward |
-|-----|---------------------|---------------|
-| 1 — RIFT | Warm welcome, threshold opening | Foundation + purple spine + dusty rose / brass ochre / dusty lavender |
-| 2 — DESCENSION | Inward pull, deepening | Deep purples + petrol / oxidized teal / dusk blue / charcoal mauve |
-| 3 — ENCOUNTER | Confrontation, recognition | Off-black + petrol / wine magenta / patina / pewter / tarnished silver. Warmth not banned — but no warm relief; if warm is used, it should disturb (oxidized copper, dried tobacco), not comfort. |
-| 4 — RELEASE | Cathartic discharge | Whole palette can activate; warm desaturated range (burnt amber, dusty coral, brass) and bright cools (Wobar cyan, slate blue) get pushed to peak. |
-| 5 — INTEGRATION | Grounded return | Foundation + purple spine + bone/ash highlights — visual callback to Act 1 region |
+Color doesn't come from the act. Green leads everywhere, and the song picks the accents.
 
 ### Transitions
 **Switch TOP** (preferred): `blend` ON, floating-point index crossfades between inputs. Only cooks inputs being blended.
@@ -444,7 +447,7 @@ Composite modes: **Add** (standard), **Screen** (prevents highlight clipping), *
 | Screen | Lighter blend, no clipping |
 | Soft Light | Subtle texture |
 
-### Circular Crop (Portal Depth)
+### Circular Crop
 1. **Circle TOP** — `bgalpha` = 0, `radius` 0.35–0.45, `softness` 0.02–0.05 (sharp edge) or 0.15–0.3 (vignette)
 2. **Composite TOP** (Inside) — Input 1 = footage, Input 2 = Circle
 
@@ -690,5 +693,4 @@ In priority order:
 
 ### Act 3 accidentally feels cathartic
 - Warm colors present — remove completely
-- Symmetry too perfect (100%) — partial mirror should be 85–90%
 - Rotation too smooth — add Noise-driven jitter

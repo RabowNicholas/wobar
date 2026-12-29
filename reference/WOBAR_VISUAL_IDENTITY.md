@@ -1,13 +1,15 @@
 ---
 title: Wobar Visual Identity — what lands and why
-version: 0.1 (opened 2026-10-27 off tunnel_v1)
-last_updated: 2026-10-27
+version: 0.2 (brand v3 note)
+last_updated: 2026-12-29
 status: live — nothing here is locked
 scope: Nick's own read on finished pieces that went right: what he liked and why. The raw material that visual design constraints get drawn from later, so pieces stay consistent with each other. Observations, not rules; each one names the piece it came from. Where an entry pulls against WOBAR_BRAND it is noted, not resolved.
-dependencies: [[reference/WOBAR_BRAND]] (Color Palette, Texture & Finish), [[reference/WOBAR_TD_REFERENCE]] §4
+dependencies: [[reference/WOBAR_BRAND]], [[working/WOBAR_VISUAL_RESET]]
 ---
 
 # WOBAR — VISUAL IDENTITY
+
+> **These are notes on one older piece, not the current look.** tunnel_v1 came before brand v3. The current look is phosphor green on black with hardware and code ([[working/WOBAR_VISUAL_RESET]]). What still carries over: color against black, density is fine, symmetry reads as order.
 
 How to add to this: after a piece lands, ask Nick what about it worked and record his answer
 with the piece's name. Once a pattern shows up across two or more pieces, it's a candidate
@@ -34,7 +36,7 @@ constraint.
 
 ## Light — a center to move toward
 
-*(tunnel_v1)* A bright white light at the vanishing point, pulling everything toward it. Nick likes it; it belongs in **portal pieces** (tunnels, descents, anything you move *into*), not as a default for every visual.
+*(tunnel_v1)* A bright white light at the vanishing point, pulling everything toward it. Nick likes it; it belongs in **tunnel pieces** (anything you move *into*), not as a default for every visual.
 
 ## Density — overload is allowed
 
@@ -50,9 +52,6 @@ constraint.
 
 ---
 
-## Pulls against WOBAR_BRAND
+## Settled since
 
-Noted here, not resolved. WOBAR_BRAND stays as written until Nick decides.
-
-- **Gloss.** Texture & Finish says *matte, not glossy; avoid metallic or reflective, except mirror moments.* tunnel_v1's iridescence depends on a glossy surface, and the color it produced is the part Nick liked most.
-- **Pure white.** The palette says highlights are *never pure white.* tunnel_v1's center light is pure white, and Nick wants it kept for portal pieces.
+Gloss and pure white used to clash with the old brand's rules. Both rules are gone, so there's no conflict left.

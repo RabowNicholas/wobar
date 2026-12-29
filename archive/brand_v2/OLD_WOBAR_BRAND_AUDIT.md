@@ -3,10 +3,13 @@ title: Brand Audit — Chris Alba Lens (Migration File)
 version: 0.1
 created: 2026-09-01
 last_updated: 2026-09-01
-status: live — audit IN PROGRESS. Nothing in this file is applied to any locked doc yet.
+status: DEPRECATED 2026-12-29 — do not use
 scope: A running record of the Chris Alba–lens brand audit (see [[working/RESEARCH_CHRIS_ALBA_FRAMEWORK]] for the instrument). Tracks every proposed change to reference/WOBAR_BRAND.md and any other locked doc it eventually touches. This file IS the migration plan — once the audit is complete and Nick approves it in full, the "MIGRATION PLAN" section at the bottom gets executed as one batch of edits to the locked docs, and this file is retired.
 dependencies: [[WOBAR_CONTEXT]], [[working/RESEARCH_CHRIS_ALBA_FRAMEWORK]], [[reference/WOBAR_BRAND]]
 ---
+
+> # ⛔ DEPRECATED — DO NOT USE
+> Old Wobar brand, replaced 2026-12-29 by `reference/WOBAR_BRAND.md` v3. Nothing here is a current rule: not the look, the words, the beliefs or the checks. Kept only so past decisions can be looked up. Any "locked", "governing" or "live" below is void.
 
 # BRAND AUDIT — CHRIS ALBA LENS
 

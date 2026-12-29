@@ -1,3 +1,6 @@
+> # ⛔ OLD BRAND — DON'T SEND THIS AGAIN AS IT IS
+> Written before brand v3 (2026-12-29). It asks for muted wireframe worlds in four palettes, and has no phosphor green, hardware or code. `working/WOBAR_World_Visuals.pdf` is the same brief. The specs section still holds. Kept because the VJ may be answering it.
+
 # Wobar — world visuals
 
 ## What Wobar is

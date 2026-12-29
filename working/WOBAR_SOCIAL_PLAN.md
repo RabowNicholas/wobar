@@ -12,7 +12,7 @@ dependencies: [[working/WOBAR_ROADMAP]], [[working/WOBAR_SURFACES]], [[working/W
 
 > **Ownership (per the Drift Rule).** This file owns **the socials role, the priority rule, the target tier, the content buckets, the peer funnel, and what counts as working.**
 > Funnels A–E and the peer layer → [[working/WOBAR_ROADMAP]] · Depth ladder and exposure status → [[working/WOBAR_SURFACES]] · Position metrics and output rate → [[working/WOBAR_GROWTH_PLAN]] · Release content architecture → [[reference/WOBAR_CONTENT]].
-> **Does NOT own the face rule.** Bucket 1 consumes it; [[reference/WOBAR_WORLD]] §4 owns it. Amended 2026-08-04 — a face is allowed in frame, brand-wide.
+> **Does NOT own the face rule.** Bucket 1 consumes it; [[reference/WOBAR_BRAND]] owns it. Amended 2026-08-04 — a face is allowed in frame, brand-wide.
 > **Supersedes the Platforms table in [[reference/WOBAR_CONTENT]]** ("TikTok = discovery / Instagram = community depth"). That split was never tested and does not survive measurement.
 
 ---
@@ -142,7 +142,7 @@ Consequences:
 
 > **Revision note.** v1.0 ran **music / memes / give-back**, with memes at the top of the funnel. Adopting Joe's list displaces memes and promotes performance into the top slot. **This is not a rename — it moves the top of the funnel from the cheapest input in the plan to the most expensive one.** What memes were, why they were demoted rather than deleted, and what was rescued out of that section → **§3.5**.
 
-> **Revision note 2, 2026-08-04.** v1.1 recorded that adopting Joe's list *"puts the top of the funnel on the one input Wobar does not have."* **That was wrong on the facts.** The input exists; the *habit* does not. Bucket 1 is rewritten below, the legibility constraint is promoted to **§3.6** because it turned out to govern two buckets rather than one, and the shot-grammar question that had been open since 2026-08-03 is resolved — by a brand-level change recorded in [[reference/WOBAR_WORLD]] §4.
+> **Revision note 2, 2026-08-04.** v1.1 recorded that adopting Joe's list *"puts the top of the funnel on the one input Wobar does not have."* **That was wrong on the facts.** The input exists; the *habit* does not. Bucket 1 is rewritten below, the legibility constraint is promoted to **§3.6** because it turned out to govern two buckets rather than one, and the shot-grammar question that had been open since 2026-08-03 is resolved — by a brand-level change recorded in [[reference/WOBAR_BRAND]].
 
 > **Revision note 3 — the reconciliation, 2026-08-13.** §3, §3.5 and §3.6 above were written on 08-03/08-04. **§0, §1, §5 and §7 were rewritten independently on 08-12 on a different machine, against v1.0, by a session that had never seen this restructure.** Both were committed; this file is the merge. **They turned out to be about different questions** — the 08-12 work reversed *whether Instagram is worth growing*, this restructure changed *what gets posted into it* — so both survive intact, and where they touch, the later evidence is recorded in place (see §3.5).
 >
@@ -176,11 +176,11 @@ Joe's stated job — *proof you can command a crowd* — is a **promoter's** cre
 **A dark club shot fails at thumbnail scale for the same reason the visualizers do.** §3.6 governs both. Stage lighting is the one thing in this bucket that reliably produces one legible high-contrast form per frame — a silhouette against a wash reads at thumbnail where a wide crowd shot does not.
 
 #### Shot grammar — RESOLVED
-**A face is allowed in frame, always. Facelessness is not the lead.** (Nick, 2026-08-04.) This overturns v1.1's assumption that hands/decks/back-of-head were the ceiling. **It is a brand-level change, not a socials one — the reasoning and its consequences are recorded at the point of decision in [[reference/WOBAR_WORLD]] §4, not here.**
+**A face is allowed in frame, always. Facelessness is not the lead.** (Nick, 2026-08-04.) This overturns v1.1's assumption that hands/decks/back-of-head were the ceiling. **It is a brand-level change, not a socials one — the reasoning and its consequences are recorded at the point of decision in [[reference/WOBAR_BRAND]], not here.**
 
 **What that hands to the plan:** the shot-grammar question is closed for every bucket at once, and no edit decision has to be relitigated later. It matters most for bedroom capture — the highest face-exposure format in the plan — which is now in bucket 2.
 
-**What the vault's own data says about the cost — and it is the honest version, not a justification.** [[working/RESEARCH_IG_MECHANICS]] §4 already found: *"Face-vs-faceless does not predict performance in this sample. Consistency of world does."* Shlump is the most face-forward comp and has the **worst** reach efficiency of the four; Of The Trees is largely silhouetted and has the best; elekktronaut is fully faceless at 11–32%. **So showing a face buys nothing measurable here — and costs nothing measurable either.** Read it as *the constraint was free to keep and is free to drop*, not as evidence for the change. The reasoning for the change is cosmological and lives in WORLD §4.
+**What the vault's own data says about the cost — and it is the honest version, not a justification.** [[working/RESEARCH_IG_MECHANICS]] §4 already found: *"Face-vs-faceless does not predict performance in this sample. Consistency of world does."* Shlump is the most face-forward comp and has the **worst** reach efficiency of the four; Of The Trees is largely silhouetted and has the best; elekktronaut is fully faceless at 11–32%. **So showing a face buys nothing measurable here — and costs nothing measurable either.** Read it as *the constraint was free to keep and is free to drop*, not as evidence for the change. It was Nick's call.
 
 **The rail that comes with it.** Facelessness used to keep the personality vector out for free. It no longer does, and any bucket with a person in frame now carries that job explicitly. **The standing rail in §3.5 is load-bearing rather than precautionary: content must signal competence, not be generally entertaining.** A clip a dark-140 producer recognises is a credential. A clip of a guy enjoying himself is a content account. Same footage, different cut.
 
@@ -192,7 +192,7 @@ Songs over video. Release and flip pushes to SoundCloud. Visualizers. **Bedroom 
 **Its binding constraint is legibility, and that constraint was promoted out of this section 2026-08-04** once bucket 1 turned out to have the same failure. See **§3.6**.
 
 #### Bedroom capture — moved here 2026-08-04, and it settles an open §7 question
-**Nick's call: bedroom is his own songs only.** It is [[reference/WOBAR_WORLD]] §9 ***Channels*** — bedroom, no ceremony, something came through and got captured — now extended from audio-only to captured-on-video. Do not coin a second name for it. ([[reference/WOBAR_CONTENT]] defines Channels as bedroom *recordings*; this is the same thing with a camera on it, and the release checklist there should absorb rather than duplicate it.)
+**Nick's call: bedroom is his own songs only.** It is [[reference/WOBAR_CONTENT]]'s ***Channels*** — bedroom, no ceremony, something came through and got captured — now extended from audio-only to captured-on-video. Do not coin a second name for it. ([[reference/WOBAR_CONTENT]] defines Channels as bedroom *recordings*; this is the same thing with a camera on it, and the release checklist there should absorb rather than duplicate it.)
 
 **Why this is the right bucket, in the plan's own terms.** §7.3 holds an unresolved question: *whether "cheap exhaust" is true — content good enough to earn a lane producer's respect is selected, not exhaust.* **This move answers it for this format.**
 
@@ -232,9 +232,9 @@ Joe's job for it is **Credibility: interactive material that serves the communit
 
 **A gift from a nobody is memorable. A gift from a big artist is marketing. The 1:1 version is worth more today than it will ever be again.**
 
-**Rule: give-back must be artifact-based, not advice-based.** Joe Rath's give-back menu is credentialed — production lessons, "who am I" vlogs, *"how to be an independent artist with no manager"* — and he can teach the path because he played EDC twice. Wobar has no result to teach from. **An artifact needs no credential: the tool either works or it does not.** *(The original line read "no result to teach from and no face." The face half was struck 2026-08-04 — see [[reference/WOBAR_WORLD]] §4. The rule stands on the credential half alone, which was always the load-bearing one.)*
+**Rule: give-back must be artifact-based, not advice-based.** Joe Rath's give-back menu is credentialed — production lessons, "who am I" vlogs, *"how to be an independent artist with no manager"* — and he can teach the path because he played EDC twice. Wobar has no result to teach from. **An artifact needs no credential: the tool either works or it does not.** *(The original line read "no result to teach from and no face." The face half was struck 2026-08-04 — see [[reference/WOBAR_BRAND]]. The rule stands on the credential half alone, which was always the load-bearing one.)*
 
-**Candidate artifacts:** free TD/visualizer tools (.tox, GLSL, audio-reactive templates) · Serum patches ([[reference/WOBAR_PATCH_SYSTEM]]) · sample packs · free-DL flips (Acyan runs *"FLIPS (FREE DL)"*) · sound design **shown, not taught** (screen recording, no voice — obeys WORLD §8).
+**Candidate artifacts:** free TD/visualizer tools (.tox, GLSL, audio-reactive templates) · Serum patches ([[reference/WOBAR_PATCH_SYSTEM]]) · sample packs · free-DL flips (Acyan runs *"FLIPS (FREE DL)"*) · sound design **shown, not taught** (screen recording, no voice).
 
 **The strongest single move, and it is not on Joe's list: make a visualizer for a rung-up artist's track and send it free.** They post it, they credit you, **your name lands inside their audience** — borrowed reach, the only kind that has ever worked here. Competence proof, rolodex and top-of-funnel in one object, in a skill nobody in dark-140 has.
 *Cost control:* build one reusable rig and swap the audio. **This is the argument for the TouchDesigner investment that has been missing** — it makes TD compound instead of producing one-offs.
@@ -258,7 +258,7 @@ Memes were bucket 2 in v1.0 and are not on Joe's list. **Demoted to an available
 **What was true about it, and still is:**
 - **Sends-per-reach is the strongest non-follower signal on Instagram** (VERIFIED, [[working/RESEARCH_IG_MECHANICS]] §1.2), and memes are the format that travels by DM.
 - Cheap — minutes, not sessions.
-- **Faceless-compatible.** No voice, no personality vector, no conflict with [[reference/WOBAR_WORLD]].
+- **Faceless-compatible.** No voice, no personality vector, no conflict with [[reference/WOBAR_BRAND]].
 - **Zero credential required** — the only bucket-grade idea in the plan that needs no capture, no release and no result.
 
 **Why that was uncomfortable:** it was the plan's only reach mechanism, and the bucket that replaced it at the top of the funnel was believed to be blocked — so the plan appeared to have no working top of funnel at all.
@@ -293,7 +293,7 @@ Joe Rath's breakout was a non-music viral reel (20M views, 1.5M likes, ~800K sha
 1. **Non-music content must signal competence, not be generally entertaining.** A joke only a dark-140 producer gets **is a credential**. A joke anyone could make is a content account. That line is the whole difference — and it governs give-back artifacts exactly as much as it governed memes.
 2. **Pin the proof.** Three pinned posts, always music or performance. Whatever the feed does below, the top of the grid reads *producer* on inspection.
 
-**⚠ Reweighted 2026-08-04.** Both fixes were written as cheap insurance while facelessness was a hard rule — the rule made "seen as a content creator" nearly impossible to trigger. **That rule is lifted ([[reference/WOBAR_WORLD]] §4), and bucket 1 puts a person in frame by definition.** These two are no longer precautions. They are the mechanism.
+**⚠ Reweighted 2026-08-04.** Both fixes were written as cheap insurance while facelessness was a hard rule — the rule made "seen as a content creator" nearly impossible to trigger. **That rule is lifted ([[reference/WOBAR_BRAND]]), and bucket 1 puts a person in frame by definition.** These two are no longer precautions. They are the mechanism.
 
 ---
 
@@ -307,7 +307,7 @@ Visualizers pull 133–314 views. `elekktronaut` runs 45K followers on pure face
 
 | | The dark-on-black trap | What passes |
 |---|---|---|
-| **Bucket 2** — visualizers | full-frame texture field, no focal element | the vector-void's single focal element against true black *is* the compliant form — bright enough to survive downscaling |
+| **Bucket 2** — visualizers | full-frame texture field, no focal element | one bright phosphor-green thing against true black *is* the compliant form — bright enough to survive downscaling |
 | **Bucket 1** — live | wide crowd shot in a dark room | silhouette against a lighting wash — stage light is the one reliable contrast source in this bucket |
 | **Bucket 1** — bedroom | flat evenly-lit room, no focal point | one lit element carrying the frame; a flat room is the same invisibility by a different route |
 

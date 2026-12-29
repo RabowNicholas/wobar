@@ -8,6 +8,8 @@ td_version_target: 2025.32820 (Non-Commercial) — POPX v1.4.0 ships against thi
 dependencies: [[td_library/TD_OPERATORS_POP]], [[td_library/TD_PATTERNS_INSTANCING]]
 ---
 
+> **⚠ The "Act" application ideas in this guide predate brand v3.** Use the technique; ignore portal, mirror and purple framing. Current look: `working/WOBAR_VISUAL_RESET.md`.
+
 # POPX LIBRARY GUIDE
 
 POPX is a third-party POP toolkit (v1.3.0, save build 2025.32460) that wraps higher-level POP operations on top of TD 2025's native POP family. Where native POPs give primitives (sphere, line, copy, attribute, normal, etc.), POPX provides composed modules — Instancer, Convert, Aim, MoveAlongCurve, MoveAlongMesh, OrientMesh, Randomize, Spring, Texture Falloff, Transform Modifier, etc. — with parameter UIs, in-viewport guides, and a shared `popxFalloff` attribute convention for layered control.
@@ -329,7 +331,7 @@ Modifiers operate on either form transparently. Use `popxto` whenever a native P
 
 **WOBAR application scenarios:**
 
-- **Audio-driven gaze field** (Act 3 confrontation, Act 1 awareness) — populate a 3D grid of instanced geometry; drive `Aimposition1/2/3` from an audio CHOP export so the field tracks energy/transient peaks. Reads as "things looking at the listener" — aligns with Act 3 mirror principle and shadow work metaphor.
+- **Audio-driven gaze field** (Act 3 confrontation, Act 1 awareness) — populate a 3D grid of instanced geometry; drive `Aimposition1/2/3` from an audio CHOP export so the field tracks energy/transient peaks. Reads as "things looking at the listener".
 - **Camera-tracking decoration** — instanced ambient objects that subtly turn toward the camera as it drifts through a scene. Adds 3D presence without per-frame Python.
 - **Returning-portal callback** (Act 5) — instanced ritual elements all rotate to face the closing portal as it shrinks. `Aimposition` = portal center, `Falloffattr` ramps from 0 → 1 as the act progresses.
 
@@ -428,7 +430,7 @@ Modifiers operate on either form transparently. Use `popxto` whenever a native P
 | Color | `Ramptop` | TOP used as 1D color lookup (0–1 input → RGBA output). Wire any animated/audio-reactive Ramp TOP for dynamic color schemes. **Per docs: ramp can be the internal editor OR an external Ramp TOP reference** — both paths are first-class. The internal editor is fine for static palettes; external Ramp TOP wins when you want to animate the gradient itself. |
 
 **WOBAR application:**
-- **WOBAR brand-palette ramp** — author a 1024×1 Ramp TOP with brand purple/black/etc keyframes; wire to any Color Modifier; all per-instance attribute → brand-palette mapping.
+- **WOBAR brand-palette ramp** — author a 1024×1 Ramp TOP with phosphor green on black keyframes; wire to any Color Modifier; all per-instance attribute → brand-palette mapping.
 - **Visualize behavior, not state** — read `Weight` from Magnetize → only magnetized instances are colored, idle ones stay neutral. The visual shows where the action is.
 - **Audio-reactive ramp scrolling** — the `Ramptop` itself can be audio-reactive (animated phase, scrolling LUT). Color mapping shifts with the music.
 
@@ -1337,7 +1339,7 @@ The result: lines that lengthen organically, pack convolutedly, and fill space w
 | `Collisioncolorr/g/b`, `Displaygeo` | Visualization |
 
 **WOBAR application scenarios:**
-- **Act 1 RIFT — gentle weaving lines** — single seed circle, slow growth, soft purple. The portal threshold drawing itself.
+- **Act 1 RIFT — gentle weaving lines** — single seed circle, slow growth, dim phosphor green.
 - **Act 2 DESCENSION — descending weave** — multiple seeds, downward-biased noise, darkening as it densifies.
 - **Act 3 CONFRONTATION — fragmented labyrinth** — high growth speed, tight `Maxdistance`, partial mirror. Confusion architecture.
 - **Act 5 INTEGRATION — settling pattern** — slow, soft, freeze (`Play=False`) for final still.
@@ -1345,7 +1347,7 @@ The result: lines that lengthen organically, pack convolutedly, and fill space w
 - **DLG + Flow combo** — insert Flow advection between DLG output and `Lineupdatepop` target. Lines grow according to fluid forces (audio-driven turbulence biasing growth direction).
 - **DLA + DLG layering** — use DLA-grown points as the DLG seed. Frost grown on mycelium. Two-fractal composition.
 
-**Brand alignment:** The labyrinth / brain-coral / fingerprint aesthetic is deeply on-brand. Reads as "intricate organic system" — the visual analog of the WOBAR therapeutic framework. Single-color renders work natively in 80% black + purple palette.
+**Brand alignment:** The labyrinth look can read as circuit traces, which fits the hardware world. Single-color renders work natively in phosphor green on black.
 
 **Cost:** scales with vertex count × Maxneighbors. 40k verts at 60fps in this example. Slows when growth approaches `Maxverts`. Use `Numhashbuckets` to tune spatial hash performance.
 
@@ -1415,7 +1417,7 @@ Optionally: set Walkersupdatepop for feedback / extension
 
 **Brand alignment notes:**
 - The DLA aesthetic IS deeply on-brand. Coral / lichen / mycelium / neural / lightning all align with WOBAR's shadow-work and "everything you need is already there" philosophy.
-- Output is naturally monochromatic-readable — works in 80% black + purple palette without recoloring.
+- Output is naturally monochromatic-readable — works in phosphor green on black without recoloring.
 - Growth is slow and meditative by default — fits Act 1/Act 2 "felt, not aggressive."
 
 **Cost:** scales with aggregated set size × walker count. 250k points (the creator's configured Maxpoints) runs 60fps in the canonical example because growth is gradual (~thousands of new points/second). Watch for slowdown as aggregation approaches Maxpoints.

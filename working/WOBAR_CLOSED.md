@@ -1,7 +1,7 @@
 ---
 title: Wobar Closed Loops
-version: 1.2
-last_updated: 2026-11-11
+version: 1.3
+last_updated: 2026-12-29
 status: live
 scope: Completed project loops archived from WOBAR_ACTIVE. Reference only — no action required.
 dependencies: [[WOBAR_CONTEXT]]
@@ -10,6 +10,22 @@ dependencies: [[WOBAR_CONTEXT]]
 # WOBAR CLOSED LOOPS
 
 Loops moved here from [[working/WOBAR_ACTIVE]] at session close-out. Most recent first.
+
+---
+
+## The old brand (v2 and before) — RETIRED 2026-12-29
+
+**What it was:** bass music as a portal inward with a mirror at the center. Shadow work, three versions of the self, nine beliefs, the Magician and Creator archetypes, desaturated purple, a wireframe void, and a vocabulary to match (the Mirror, Wanderers, the Ether, the Passage, glimpses).
+
+**Why it was dropped.** Nick rebuilt the brand from what they actually make and like. The old one kept adding layers of explanation, and that was the tension: "I think my outward facing brand should just [be] the visualizers and music and focusing on getting lost in it. That is the tension I keep feeling whenever we do this kinds of exercises." Portal: "the word portal can just disappear. I don't like it." No escape and no gurus: "Kill no escape. Kill no gurus."
+
+**Don't re-propose:** portals or mirrors as concepts, shadow work or anything spiritual as a message, purple as the lead, a wireframe void as the identity, a coined name for fans, a meaning for the mark, or monotony as the enemy (it's complacency).
+
+**What survived:** the mark, the daemon, localhost, root access, the terminal, OCR A, the 5 Acts as a loose feel, avoiding rushed tension and release, and the build rules in [[working/WOBAR_VISUAL_RESET]] §2.
+
+**World Doc thread, closed with it.** WORLD never left draft. Its open questions (where the ground truth sits, the first void poem, the first Passage) are moot.
+
+**Where it is:** `archive/brand_v2/`. History only.
 
 ---
 

@@ -32,7 +32,7 @@ A numbered flip series. The name is the frame: each entry is a flip of something
 >
 > **The rename was nearly free and that is the transferable part:** 228 combined plays across nine months meant there was no equity to lose. **A numbered series can only be renamed cheaply while it is small**; the window closes as it works.
 >
-> **"Portal" itself stays** — see the note in [[reference/WOBAR_WORLD]] §9. The mix series and the *Portal EP* are the same shape at two durations, which is a family, not a collision.
+> **⚠ "Portal" is out too, as of 2026-12-29.** Nick dropped the word from the brand. `Portal // 001–003` is still the live name on SoundCloud, so **the set series needs a new name before 004.** Nick hasn't picked one, so don't invent it.
 
 ### Why the premise is safe
 The title sounds like a confession and is not. **Tape B's *Vibe Check Vol. 3* is openly uncleared major-label material** — Mariah Carey, Lady Gaga, Destiny's Child, t.A.T.u. — published on his verified main handle. GorillaT runs *Gorilla Tapes* the same way. **The practice is the scene norm; naming it is the only novel part.**
@@ -54,7 +54,7 @@ beat 2   what it became                    ← the credential
 ### Constraints it inherits
 - **§3.6 legibility** — a DAW screen recording passes this easily, and the vault has in-lane evidence: `@vanda.wav` runs DAW screens and artwork faceless at ~145% views-per-follower; `@coido__` runs hardware jams at ~124% ([[working/RESEARCH_IG_COMPS]]). **This is the format the comps say works, done by the artists closest to Wobar's size.**
 - **§3.5 standing rail** — competence, not general entertainment. See the open question below, because the title only half-passes it.
-- **WORLD §8 — shown, never explained.** Screen recording, no voice, no tutorial. A flip taken apart on camera is a demonstration; a flip explained is a lesson, and Wobar has no result to teach from.
+- **Shown, never explained.** Screen recording, no voice, no tutorial. A flip taken apart on camera is a demonstration; a flip explained is a lesson, and Wobar has no result to teach from.
 
 ### Open questions
 1. **Does the name cover both surfaces, or only SoundCloud?** The strongest read is one name across both — the SoundCloud numbered series is the release container, the IG clips are its promotion, exactly as *Driptapes* works. **Not yet decided.** If it is SoundCloud-only, the IG clips need their own frame and the serialization argument weakens.

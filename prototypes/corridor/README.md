@@ -4,8 +4,10 @@ version: 1.0
 last_updated: 2026-07-14
 status: live
 scope: WebGL/Shadertoy look-dev sketches for the corridor spine. Prototype here, port to glslTOP. Governed by [[working/WOBAR_VISUAL_RESET]] §3.
-dependencies: [[working/WOBAR_VISUAL_RESET]], [[reference/WOBAR_WORLD]], [[reference/WOBAR_TD_REFERENCE]]
+dependencies: [[working/WOBAR_VISUAL_RESET]], [[reference/WOBAR_TD_REFERENCE]]
 ---
+
+> **⚠ Written under the old brand.** The belief, portal, mirror and world language here records how this piece was made. It isn't a rule for new work: see [[reference/WOBAR_BRAND]]. Old docs it cites are in `archive/brand_v2/`.
 
 # CORRIDOR PROTOTYPES
 

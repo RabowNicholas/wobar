@@ -2,13 +2,13 @@
 title: Wobar Emotional Register
 version: 1.0
 last_updated: 2026-05-05
-status: locked
+status: DEPRECATED 2026-12-29 — do not use
 scope: The emotional identity of each act and cusp. Used as the on-brand check during creative sessions — does this visual emotionally align with the act this track lives in?
 dependencies: [[WOBAR_FRAMEWORK]], [[WOBAR_BRAND]]
 ---
 
-> ### ⚠ WOBAR_BRAND v3 wins — 2026-12-29
-> This doc was built on the old brand and has not been rewritten yet. Where it disagrees with [[reference/WOBAR_BRAND]] v3, **v3 wins.** The 5 Acts are loosening into a feel, not a rigid structure. Portal, mirror and psyche framing is out.
+> # ⛔ DEPRECATED — DO NOT USE
+> Old Wobar brand, replaced 2026-12-29 by `reference/WOBAR_BRAND.md` v3. Nothing here is a current rule: not the look, the words, the beliefs or the checks. Kept only so past decisions can be looked up. Any "locked", "governing" or "live" below is void.
 
 # WOBAR EMOTIONAL REGISTER
 

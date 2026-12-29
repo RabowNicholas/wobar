@@ -182,57 +182,44 @@ All audio merged to single Null CHOP as export point.
 
 ## Visual Identity Lens
 
-Visuals lean **mirrors and encounter** over portals and journey. Build for stillness-with-depth, recursive recognition, the gap between observer and image — not forward motion or arrival narratives. Brand docs (`WOBAR_BRAND.md`, `WOBAR_FRAMEWORK.md`, `WOBAR_COPY.md`) keep their existing language; this lens governs visual decisions only.
+**Phosphor green on black. Chips, boards, wires, code. Clean and simple, a bit broken, fun.** `working/WOBAR_VISUAL_RESET.md` governs; read it before any build. One check: does it pull people in, or pull them out?
 
 ---
 
 ## Color System
 
-The palette is the **WOBAR desaturated psychedelic range** — see `WOBAR_TD_REFERENCE.md §4` for the full swatch with hex values. Black and deep purple remain the foundation; mauves, magentas, slates, oxidized organics, ambers, and mirror metallics are all **first-class** alongside them, not rare accents.
+**Phosphor green leads, always**, whatever the act. Swatches: `WOBAR_TD_REFERENCE.md §4`. Every other color is an accent the song has to ask for. The exact green isn't locked, so say which value you used. Keep glow low and let Nick push it up.
 
-**Core discipline:** desaturated psychedelic. Muted 30–40% from full neon. Never pure neon, glowstick, candy, or safety colors. When LED-style glow is in play, the *light* brightens but the underlying hue stays in the palette — no "muted base + neon glow on top."
-
-**Color-grading pipeline (now optional, no longer mandatory force-to-grayscale):**
+**Color-grading pipeline (optional):**
 
 ```
-[Source] → Level TOP (mild grade) → optional Lookup TOP ← Ramp TOP (1024×1, drawn from WOBAR palette)
+[Source] → Level TOP (mild grade) → optional Lookup TOP ← Ramp TOP (1024×1, phosphor route by default)
 ```
 
-- Use a **Lookup TOP + Ramp** when you want a scene to commit to a color route (purple monochrome, oxidized-rust, slate-and-mauve, etc.). Build the Ramp from the swatch in `WOBAR_TD_REFERENCE.md §4`.
+- Use a **Lookup TOP + Ramp** when you want a scene to commit to one color route (phosphor by default). Build the Ramp from the swatch in `WOBAR_TD_REFERENCE.md §4`.
 - **Skip the Lookup** when you're already rendering inside the palette (PBR materials with palette colors, GLSL shaders using the palette vec3s, native instance colors). Just grade with Level for contrast/black point.
-- The old `HSV Adjust (saturationmult 0.15)` pre-step is **no longer required** — that pipeline forced everything to purple-monochrome, which is the wrong default now. Use it only when you specifically want to recolor a saturated source through a single-hue ramp.
+- Use `HSV Adjust (saturationmult 0.15)` first only when recoloring a saturated source through a single-hue ramp.
 
 ---
 
 ## Materials and Surface
 
-Texture vocabulary is **wider than before**. Matte, rough, organic grain still works. So do metallic, glossy, and reflective surfaces — gloss is no longer banned.
+**Start from hardware:** solder, copper, fiberglass board, chip plastic, glass, wire, CRT phosphor. Matte, gloss and metal are all fine.
 
-- **Permitted:** matte, rough, gritty, organic grain, oil-on-water, oxidized metal, tarnished mirror, polished metal, anodized titanium, glass, wet ceramic, lacquer, **chromatic aberration (CA / RGB channel split) as nostalgic / VHS / analog signal distortion** — not as rainbow effect
-- **Lean away from traditional rave:** glowstick brightness, plastic-bright surfaces, candy-pop sheen, holographic-foil rainbow shifts (different from CA — see below)
-- **Bioluminescence-style glow still preferred for dim scenes** (deep-sea creature, not LED rave-stick), but LED glow is not banned — it has to stay desaturated
-- Reference fields: Tipper visuals, Of The Trees album art, oxidized copper, bioluminescent deep-sea, 70s psychedelic art aged 50 years, oil-on-water darkened, Alex Grey's darker bodies of work
-
-### Chromatic aberration — nostalgic register, not act-locked
-
-CA reads two ways. **Off-brand:** rave-bright RGB rainbow (festival lights, holographic foil glamour). **On-brand:** subtle VHS-tape signal-bleed, aged-film magnetic distortion, 70s psychedelic art faded 50 years, analog signal degradation. Tone is the difference: muted + small offset = analog/nostalgic; saturated + large offset = rainbow/rave.
-
-- **Use CA freely as a nostalgic / analog primitive.** Not act-specific. Lives in the shared visual vocabulary (`WOBAR_TD_REFERENCE.md §3`).
-- **Recipe (TD has no native CA op):** 3 levelTOPs to isolate channels (red: `highg=highb=0`; green: `highr=highb=0`; blue: `highr=highg=0`) → 2 transformTOPs to offset R and B in opposite directions (G stays center) → 2 add-blend compositeTOPs to recompose. ~7 ops total.
-- **Tune to stay nostalgic:** small offsets (1-3px or 0.005-0.015 fraction), partial-channel reduction so the bleed is dim not vivid, optional grain/desaturation pass after to age the result.
-- **Canonical example:** TR cell of the eyes_cut_deeper grid (`touchdesigner/networks/eyes_cut_deeper/`). Static-amplitude CA + animated TV static, driven by transient.
+- **Lean away from:** glowstick brightness, candy-pop sheen, holographic-foil rainbow.
+- **Chromatic aberration is killed** (2026-11-06). Don't use it or re-propose it.
 
 ---
 
 ## Act Identity
 
-Acts have **emotional registers** (from `WOBAR_FRAMEWORK.md`) and a **shared visual vocabulary** (`WOBAR_TD_REFERENCE.md §3`). They no longer have hard required/forbidden constraints. The act's identity emerges from the music + the brief; visuals serve the act's emotional register without a checklist.
+Acts are a **feel for how a set moves** (`WOBAR_FRAMEWORK.md`), with a **shared visual vocabulary** (`WOBAR_TD_REFERENCE.md §3`). They no longer have hard required/forbidden constraints. The act's identity emerges from the music + the brief; visuals serve the act's emotional register without a checklist.
 
 What this means for builds:
 - Don't validate visuals against required-vocabulary tables (there is no longer a table).
 - An Act 1 build doesn't have to be a circle. An Act 3 build doesn't have to be a tunnel. An Act 4 build doesn't have to explode outward.
 - The `WOBAR_TD_REFERENCE.md §3` primitives are starting points and reusable vocabulary, not act-locked requirements.
-- Cross-act color borrowing is fine when it serves the moment.
+- Color doesn't come from the act.
 - The act's *emotional register* is still load-bearing — Act 3 should still feel confrontational, Act 4 should still feel cathartic. That comes from the music, the motion, and the build's overall shape, not from a banned-color list.
 
 ---

@@ -71,7 +71,7 @@ Every door in this plan is taste-gated, and **no research in this session touche
 
 → **Account separation is NOT the practice in this scene.** An earlier recommendation to split handles is retracted; it derived an action from a confirmed *mechanism* (strikes are account-level and terminal) without a measured *rate*, against an observed industry norm that runs the other way.
 
-→ **The numbered flip series is a real, established format.** Name it, number it, keep it running. The mix/set series already exists — **`Portal // 001–003`**, renamed from *Portal Journey* 2026-08-07 ([[working/FORMAT_TESTING]]).
+→ **The numbered flip series is a real, established format.** Name it, number it, keep it running. The mix/set series already exists — **`Portal // 001–003`**, renamed from *Portal Journey* 2026-08-07, and due a new name now that "portal" is out ([[working/FORMAT_TESTING]]).
 
 → **NAMED 2026-08-04 (Nick): *SAMPLES I'LL NEVER GET CLEARED*.** The instruction above had been open since 2026-07-26. **No collision — *Portal //* is the mix/set series, *Samples* is the flip series**, and two concurrent numbered series on one main handle is exactly the Tape B pattern this section cites. Format spec, open questions and kill condition → [[working/FORMAT_TESTING]]. Bucket placement → [[working/WOBAR_SOCIAL_PLAN]] §3, bucket 2.
 
@@ -181,7 +181,7 @@ Private links, same afternoon as label submissions. Track who plays what.
 
 ## 7. Parked — consciously
 
-Terminal Rebuild · Mirror Threshold / the Ether · per-track visualizers for social · world-doc expansion · the live TD performance system.
+Terminal Rebuild · the SMS list · per-track visualizers for social · the live TD performance system.
 
 **Unparked 2026-08-12: IG growth strategy.** Now governed by [[working/WOBAR_SOCIAL_PLAN]] §1, and bounded by its §0 — it runs on surplus and never ahead of a release.
 

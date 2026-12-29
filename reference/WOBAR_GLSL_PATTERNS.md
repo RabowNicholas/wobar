@@ -1,13 +1,15 @@
 ---
 title: WOBAR GLSL Patterns
-version: 2.0
-last_updated: 2026-04-30
+version: 2.1 (phosphor palette added, old shaders flagged for recolor)
+last_updated: 2026-12-29
 status: live
-scope: Act-affiliated GLSL TOP fragment shader patterns for WOBAR. 2 shaders per act, audio-reactive, paste-ready for TD GLSL TOP. Each shader saved as .frag in touchdesigner/glsl/. Per-act sensibilities are starting points, not rules.
+scope: GLSL TOP fragment shader patterns, audio-reactive, paste-ready for TD GLSL TOP. Files in touchdesigner/glsl/. The shaders predate brand v3 and need recoloring.
 dependencies: [[reference/WOBAR_TD_AGENT_RULES]], [[reference/WOBAR_FRAMEWORK]]
 ---
 
 # WOBAR GLSL PATTERNS
+
+> **⚠ The ten shaders below were made for the old brand.** Their purples, teals and portal names are how the files were built, not rules. **Use the technique, then recolor to phosphor green on black** with the constants in Palette Reference. Any "required" color or "no departures" line in a shader entry is void.
 
 Paste-ready fragment shaders for TD GLSL TOP. Audio-reactive via uniforms. No external library dependencies.
 
@@ -163,7 +165,7 @@ Key technique: Two-axis sine distortion + per-row hash block shift on transient.
 
 ## Act 4 / RELEASE — Outward, full palette, warm accents required, rhythm
 
-**Sensibility:** cathartic discharge, outward force, rhythm-driven, heavy but held — not chaos. The whole desaturated psychedelic palette can activate here; warm desaturated range (burnt amber, dusty coral, brass) and bright cools (Wobar cyan, slate blue) get pushed to peak.
+**Sensibility:** cathartic discharge, outward force, rhythm-driven, heavy but held — not chaos. *(Old palette, recolor.)* The whole palette can activate here; warm desaturated range (burnt amber, dusty coral, brass) and bright cools (Wobar cyan, slate blue) get pushed to peak.
 
 ### act4_radial_burst.frag
 File: `touchdesigner/glsl/act4_radial_burst.frag`
@@ -183,7 +185,7 @@ Outward expanding rings + radial rays. Warm orange (#B45014) burst on every tran
 
 Key technique: `fract(r * uRingCount - scroll)` with positive scroll = outward expansion. Transient orange: `warmOr * flashFade` where `flashFade = exp(-r * 2.5) * uTransient` — warm orange radiates from center on every note attack.
 
-**Act 4 rule:** `warmOr = vec3(0.706, 0.314, 0.078)` (#B45014). This line must exist in every Act 4 shader.
+*(Old rule, void)* `warmOr = vec3(0.706, 0.314, 0.078)` (#B45014). The old brand required this line in every Act 4 shader.
 
 ---
 
@@ -311,17 +313,24 @@ vec2 kaleido(vec2 uv, float folds, float mirrorAmt) {
 
 ---
 
-## Palette Reference (vec3 — desaturated psychedelic range)
+## Palette Reference (vec3)
 
-The full palette swatch with hex values lives in `WOBAR_TD_REFERENCE.md §4`. Below are the most-used `vec3`s — drop these into shaders directly. **Never** use pure neon, glowstick, or candy-bright values. Muted 30–40% from full saturation is the discipline.
+The full palette swatch with hex values lives in `WOBAR_TD_REFERENCE.md §4`. **Phosphor green leads, always.** Everything after it is an accent the song has to ask for. The green values are a starting point: Nick hasn't picked the exact one.
 
 ```glsl
-// Foundation
+// Phosphor green — the lead (starting values, not locked)
+const vec3 PHOSPHOR          = vec3(0.200, 1.000, 0.200);  // #33FF33
+const vec3 PHOSPHOR_MID      = vec3(0.122, 0.600, 0.122);  // #1F991F
+const vec3 PHOSPHOR_DIM      = vec3(0.059, 0.302, 0.059);  // #0F4D0F
+const vec3 PHOSPHOR_TRACE    = vec3(0.020, 0.102, 0.020);  // #051A05
+
+// Ground
 const vec3 BLACK             = vec3(0.000, 0.000, 0.000);
 const vec3 OFFBLACK_PURPLE   = vec3(0.055, 0.031, 0.075);  // #0E0813
 const vec3 CHARCOAL_MAUVE    = vec3(0.122, 0.094, 0.157);  // #1F1828
 
-// Purple spine
+// ---- ACCENTS from here down ----
+// Purples (no longer the lead)
 const vec3 DEEP_PURPLE_DARK  = vec3(0.098, 0.000, 0.157);  // #190028
 const vec3 DEEP_PURPLE_MID   = vec3(0.176, 0.020, 0.275);  // #2D0546
 const vec3 DEEP_PURPLE_HI    = vec3(0.353, 0.059, 0.471);  // #5A0F78
@@ -357,25 +366,17 @@ const vec3 BRASS_OCHRE       = vec3(0.722, 0.600, 0.345);  // #B89958
 const vec3 MUTED_ORANGE      = vec3(0.757, 0.478, 0.306);  // #C17A4E
 const vec3 DUSTY_CORAL       = vec3(0.706, 0.451, 0.408);  // #B47368
 
-// Mirror metallics (gloss / metallic permitted)
+// Metals
 const vec3 TARNISHED_SILVER  = vec3(0.431, 0.431, 0.451);  // #6E6E73
 const vec3 OXIDIZED_COPPER   = vec3(0.435, 0.306, 0.227);  // #6F4E3A
 const vec3 BRONZE_PATINA     = vec3(0.353, 0.322, 0.251);  // #5A5240
 const vec3 PEWTER            = vec3(0.557, 0.557, 0.580);  // #8E8E94
 
-// Pale highlights (no pure white)
+// Pale highlights
 const vec3 BONE              = vec3(0.780, 0.733, 0.651);  // #C7BBA6
 const vec3 ASH               = vec3(0.580, 0.549, 0.620);  // #948C9E
 ```
 
-### Per-Act Color Affinities (suggestions, not rules)
+### Color and the acts
 
-Acts no longer have required/forbidden palettes. These are starting points — pull toward these regions when the act's emotional register calls for it; cross-borrow freely when it serves the moment.
-
-| Act | Pulls toward |
-|-----|--------------|
-| 1 — RIFT | Foundation + purple spine + dusty rose / brass ochre / dusty lavender |
-| 2 — DESCENSION | Deep purples + petrol / oxidized teal / dusk blue / charcoal mauve |
-| 3 — ENCOUNTER | Off-black + petrol / wine magenta / patina / pewter / tarnished silver. Warmth not banned — but if used, it should disturb (oxidized copper, dried tobacco), not comfort. |
-| 4 — RELEASE | Whole palette can activate; warm desaturated (burnt amber, dusty coral, brass) and bright cools (Wobar cyan, slate blue) get pushed to peak. |
-| 5 — INTEGRATION | Foundation + purple spine + bone/ash highlights — visual callback to Act 1 region |
+Color doesn't come from the act. Green leads everywhere, and the song picks the accents.

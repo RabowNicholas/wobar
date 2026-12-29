@@ -160,7 +160,7 @@ And **the vault already scored it and never saw the door.**
 | **Past-performance line** | Empty. §1. The binding constraint |
 | **Working EPK** | **`/epk` on wobar.music renders empty** — it queries Sanity types that have no schema (`siteConfig`, `epkConfig`, `featuredTrack`, `tourDate`) and swallows the miss. Per [[working/WOBAR_ACTIVE]] |
 | **A mix to submit** | ✅ **Exists** — the published 1:39:11 set |
-| **Press photo** | Unknown. Face is permitted brand-wide since 2026-08-04 ([[reference/WOBAR_WORLD]] §4), so nothing blocks one |
+| **Press photo** | Unknown. Face is permitted brand-wide since 2026-08-04 ([[reference/WOBAR_BRAND]]), so nothing blocks one |
 | **Label release** | Zero. Gates rung 4 |
 
 **The EPK is the cheapest and it is broken in a way nobody would notice** — the page does not error, it renders empty. Anyone Nick sends it to sees a blank.

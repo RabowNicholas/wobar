@@ -1,11 +1,11 @@
 ---
 title: Wobar Surfaces — Depth Map & Exposure Status
-version: 2.4 (+ §2.5 addresses · §3.1 re-verification · §3.2 claim-the-scale · §3.3 routing defect · §6 terminal strategy, renumbered from §5, two corrections + `listen` deployment — 2026-08-07)
+version: 2.5 (depth ladder and terminal strategy brought in line with brand v3, surface roles moved in)
 created: 2026-07-27
-last_updated: 2026-08-07
+last_updated: 2026-12-29
 status: live — strategy: the depth and duration map
-scope: How deep into the world each surface reaches, for whom, and what is currently deployed there. OWNS the depth ladder and per-surface exposure status. Does NOT own surface roles (WORLD §7.5), voice registers (WOBAR_COPY), or source bios (WOBAR_COPY BIO TEMPLATES).
-dependencies: [[reference/WOBAR_WORLD]], [[reference/WOBAR_COPY]], [[working/WOBAR_ROADMAP]]
+scope: How deep into the world each surface reaches, for whom, and what is currently deployed there. OWNS the depth ladder and per-surface exposure status. Also owns surface roles. Does NOT own the voice (WOBAR_COPY) or source bios (WOBAR_COPY BIO TEMPLATES).
+dependencies: [[reference/WOBAR_BRAND]], [[reference/WOBAR_COPY]], [[working/WOBAR_ROADMAP]]
 ---
 
 # SURFACES — DEPTH MAP & EXPOSURE STATUS
@@ -14,21 +14,22 @@ dependencies: [[reference/WOBAR_WORLD]], [[reference/WOBAR_COPY]], [[working/WOB
 > Surfaces are **membranes onto it** — each exposes a different audience to a
 > different depth. This file maps that, and records what is deployed where.
 >
-> **Ownership (Drift Rule):** depth ladder + exposure status here · surface *roles* → [[reference/WOBAR_WORLD]] §7.5 · *registers* → [[reference/WOBAR_COPY]] · source bios → COPY BIO TEMPLATES · door copy → [[working/MIRROR_THRESHOLD_SPEC]] §0.
+> **Ownership (Drift Rule):** depth ladder, exposure status and surface roles live here · voice and source bios → [[reference/WOBAR_COPY]].
+>
+> **The dated findings in §3 to §6 are records** and quote old copy as it was found. The Mirror, Wanderers and the Passage are gone (brand v3, 2026-12-29).
 
 ---
 
 ## §1 — THE DEPTH LADDER
 
-`WORLD` §7 models this as binary — *seen world* above, *the underneath* below, one threshold between. **That is too coarse.** It has one door; most surfaces never get near it.
+Most surfaces only ever show the music, and that's fine. A few can show more.
 
 | Depth | What's exposed | Who's there | How |
 |---|---|---|---|
-| **0 — The sound** | nothing but music. No world | strangers, algorithms, A&Rs, DJs | a track exists and hits |
-| **1 — The shape** | something is *structured*. An arc, a recurring mark, artwork that rhymes | repeat listeners, followers | **structure and image only — never words** |
-| **2 — The voice** | Wobar as a presence, not just output | fans | journal register |
-| **3 — The language** | the world's own vocabulary. Cosmology visible as a *thing* | Wanderers | source register, figurative licence |
-| **4 — The centre** | the Mirror | nobody arrives — it is **glimpsed** | shown, never explained (§8) |
+| **0 — The sound** | nothing but music | strangers, algorithms, A&Rs, DJs | a track exists and hits |
+| **1 — The look** | a world you recognize: green on black, hardware, the mark | repeat listeners, followers | image only, never words |
+| **2 — The voice** | Wobar as a presence, not just output | fans | plain captions, `root access` |
+| **3 — Inside it** | somewhere to get lost in | people who came looking | the terminal, a full set, the live room |
 
 ### Every surface, placed
 **Operates** = where it sits now. **Ceiling** = the deepest it could ever go.
@@ -45,17 +46,16 @@ dependencies: [[reference/WOBAR_WORLD]], [[reference/WOBAR_COPY]], [[working/WOB
 | Release artwork | 1 | **1** | Pure shape, never words. **Highest-frequency depth-1 surface** |
 | YouTube | 1 | **2** | Chaptered sets = shape. About = voice |
 | Flow State / live | 1 | **3** | Bodies in a room. Deepest possible physical surface. Undesigned |
-| SMS / Mirror | — | **3** | The door. Crossing is the act |
-| **wobar.music (terminal)** | **3** | **3** | **LIVE.** Where the language lives openly |
-| The Passage | — | **3** | Deepest *written* form |
+| SMS list | — | **2** | Not running. Returns later with a new keyword |
+| **wobar.music (terminal)** | **3** | **3** | **LIVE**, still carrying old-brand content |
 | The mark | 1 | **1** | Cross-cutting, wordless, no register risk |
-| **The music** | 0 | **4** | **The only surface with a ceiling of 4.** Can show the centre and structurally cannot explain it |
+| **The music** | 0 | **3** | A full set does this better than anything else |
 
 ### What the map shows
 1. **Almost everything operates at depth 0**, with ceilings of 0–1. That is what those surfaces *are*. The mistake is pushing world into them.
 2. **Depth 1 is the entire mid-range and it is almost unbuilt** — artwork, Canvas, chaptered sets, the mark recurring. Shape and image, no words. Cheapest depth to build, least built.
-3. **There is nothing between depth 1 and depth 3.** Depth 2 — Wobar as a voice — has no home. IG stories were meant to hold it; ~~IG is demoted~~ **IG is no longer demoted (2026-08-12), but that does not fix this** — its assigned jobs are credibility and reading the music, not carrying voice, and its ceiling is still 1. SMS holds depth 2 and does not exist yet. **Someone who loves the music still has nowhere to meet the person.**
-4. **The music reaches 4 without a single word.** Why the vault says the audio was always closest to the world.
+3. **There is nothing between depth 1 and depth 3.** Depth 2 — Wobar as a voice — has no home. IG stories were meant to hold it; ~~IG is demoted~~ **IG is no longer demoted (2026-08-12), but that does not fix this** — its assigned jobs are credibility and reading the music, not carrying voice, and its ceiling is still 1. The SMS list could hold depth 2 and isn't running. **Someone who loves the music still has nowhere to meet the person.**
+4. **The music gets to 3 without a single word.** That's the brand: music and visuals you get lost in.
 
 ### §1.5 — THE SECOND AXIS: DURATION HELD
 
@@ -82,11 +82,11 @@ Added 2026-07-30. Depth answers *how much world is exposed*. It does not answer 
 
 ### The pre/post-experience test — apply to any new surface
 **SoundCloud's bio is read *before* listening** (an A&R deciding whether to press play) → utility, five seconds, world is friction.
-**YouTube's About is read *after*** (someone who watched, asking what that was) → world belongs.
+**YouTube's About is read *after*** (someone who watched, asking what that was) → a little more about the project fits.
 Same artifact type, opposite answers.
 
 ### Structure exposes more than prose
-A **chaptered set** makes the five-act arc visible without a word about it. The **Portal EP** *is* the arc made audible. **Structural exposure never violates §8** — it shows and cannot tell.
+A **long set** shows that Wobar takes people somewhere without a word about it. Showing it always beats saying it.
 
 ---
 
@@ -167,7 +167,7 @@ Spotify is consumed as **standalone tracks** — §1.5 already says a track hold
 
 **Instagram's only link is `wobar.music`.** The highest-traffic surface, whose audience is peers who have never heard the music, sends every one of them to the depth-3 room.
 
-Backwards in both directions: **strangers get a terminal instead of music, and the terminal gets strangers instead of Wanderers.** Prescribed in July, not shipped. **SoundCloud is the mouth; the terminal sits at the end of the path, not the start.**
+Backwards in both directions: **strangers get a terminal instead of music, and the terminal gets strangers instead of fans.** Prescribed in July, not shipped. **SoundCloud is the mouth; the terminal sits at the end of the path, not the start.**
 
 ### Deployed copy
 Source bios are owned by [[reference/WOBAR_COPY]]. Surfaces deploy them + a surface-appropriate utility block. **One bio, many deployments — never a new variant.**
@@ -185,9 +185,9 @@ Source bios are owned by [[reference/WOBAR_COPY]]. Surfaces deploy them + a surf
 | **The demo submission text** | ⚠️ **The highest-stakes copy of the year and it has no owner.** Deadbeats' form asks *"tell us about yourself."* Not the EPK bio, not the world-facing bio. **Blocking Phase 1 of the roadmap** |
 | **The EPK** | Copy written and approved in COPY. No document, no URL, nothing to send |
 | **Apple Music** | Real artist bio, second-largest DSP. **Almost certainly carrying the same manifesto text as Spotify. Unreviewed** |
-| **Bandcamp** | Most artist-controlled DSP. Natural home for the Passage and physical objects |
+| **Bandcamp** | Most artist-controlled DSP. Natural home for physical objects |
 | **`root access` — IG broadcast channel** | **Planned 2026-11-02, not set up. Trigger: 1K Instagram followers** (Nick). Snippets and works-in-progress shared to ask for feedback. The super-fan room: fans talk to Nick *and to each other*. **This is the first planned home for depth 2** (§1 note 3: someone who loves the music has nowhere to meet the person). It is Nick, not the daemon, so it covers the gap §6 says the terminal can't |
-| **`localhost` — Wobar's radio show** | **Locked 2026-11-02.** "Wobar presents localhost on Flow State Radio." Flow State owns the station; other FS artists host their own shows on it. Format and cadence still open. Name owned by [[reference/WOBAR_WORLD]] §naming |
+| **`localhost` — Wobar's radio show** | **Locked 2026-11-02.** "Wobar presents localhost on Flow State Radio." Flow State owns the station; other FS artists host their own shows on it. Format and cadence still open. Name owned by [[reference/WOBAR_BRAND]] |
 | **X** | **Gate, not strategy.** Required field on some label forms |
 | ~~TikTok~~ | **Upgraded 2026-07-30** → secondary peer-exposure surface, crosspost only. No longer merely a gate. See [[working/WOBAR_SOCIAL_PLAN]] §6 |
 | **Set capture** | ⚠ **Nothing *systematically* films the Flow State sets** — but footage exists (the published 1:39:11 set, §3, plus ad hoc clips). Live is the deepest physical surface in the map (ceiling 3) and still marked *undesigned*. **Revised 2026-08-04: this no longer blocks SOCIAL_PLAN bucket 1** — the blocker was read as *no footage* when it was always *no habit* (§2 note 2 said exactly this). A set that isn't captured makes fans in the room and nothing anywhere else |
@@ -214,7 +214,7 @@ Three absences, stated as facts rather than tasks:
 
 ## §6 — WOBAR.MUSIC — WHAT THE TERMINAL IS FOR
 
-*Added 2026-08-07. Numbered §5 on creation, colliding with the existing §5 — renumbered §6 same day; nothing linked to it. Strategy only. Form and mechanics stay in [[working/WEB_HOME_SPEC]]; surface **role** stays in [[reference/WOBAR_WORLD]] §7.5. This section owns **what job it does in the system**.*
+*Added 2026-08-07. Numbered §5 on creation, colliding with the existing §5 — renumbered §6 same day; nothing linked to it. Strategy only. Form and mechanics stay in [[working/WEB_HOME_SPEC]]; this section owns **what job it does in the system**.*
 
 ### The property nothing else has
 
@@ -240,11 +240,11 @@ The consequences are arithmetic, not opinion. `poem` has three entries, so a sec
 
 **It is not an acquisition surface and must never be measured as one.** Traffic to wobar.music is a vanity number, and **a stranger arriving is a routing failure, not a success** (§3.3).
 
-**The one metric that means anything: `found` Wanderers.** `source: invited | found` — `invited` is Nick doing outreach; **`found` is the terminal working.**
+**The one metric that means anything: people who found the list through the terminal.** `source: invited | found` — `invited` is Nick doing outreach; **`found` is the terminal working.** There's no list to join right now, so this waits for the SMS return.
 
-⚠ **Corrected 2026-08-07 — the field is specified, not built.** This said *"[[working/MIRROR_THRESHOLD_SPEC]] §0 already built the field."* §0 **specifies** it; the deployed schema does not have it. `lib/db/schema.sql` is `subscribers(id, phone, opted_in, opted_out_at, created_at)` — no `source` column — and the project carries **no analytics of any kind**.
+⚠ **Corrected 2026-08-07 — the field is specified, not built.** This said *the SMS spec §0 already built the field* (now `archive/brand_v2/OLD_MIRROR_THRESHOLD_SPEC.md`). §0 **specifies** it; the deployed schema does not have it. `lib/db/schema.sql` is `subscribers(id, phone, opted_in, opted_out_at, created_at)` — no `source` column — and the project carries **no analytics of any kind**.
 
-So `found` is not merely zero pending the door: **it is unmeasurable, and would stay unmeasurable if the Mirror shipped tomorrow.** Return visits — the second success signal for this surface — are likewise unrecorded. **Two of the three signals this section names have no instrument.** The column is one line of DDL and has to land with the Mirror build, not after it.
+So `found` is not merely zero pending the door: **it is unmeasurable, and would stay unmeasurable if the list came back tomorrow.** Return visits — the second success signal for this surface — are likewise unrecorded. **Two of the three signals this section names have no instrument.** The column is one line of DDL and has to land with the list, not after it.
 
 Not: sessions, bounce rate, time-on-page as a headline, or anything Instagram sends it.
 
@@ -260,7 +260,7 @@ Not: sessions, bounce rate, time-on-page as a headline, or anything Instagram se
 
 `listen` was a typed command behind `menu`. It is now a bracketed **`[ listen ]` button** under the mark, above the daemon's first line, rendered before the intro finishes typing. The platform pick renders as buttons too, so **the whole path from arrival to the music completes without a keyboard**. Taps route through the same handler as typed input, so the transcript records a tap identically to a typed command and the terminal stays a record of what you did. **SoundCloud now leads the platform order** (§3.3 — SoundCloud is the mouth). Listen mode accepts a platform name as well as its number. Commit `9c03a45`.
 
-**Reasoning (Nick's call).** While §3.3 stays live, arrivals here are disproportionately strangers, and the room offered them nothing reachable without tapping the screen, waiting for a keyboard and typing six characters. Bracketed rather than filled so it reads as a terminal token, not a marketing CTA. It sits in the scroll flow rather than pinned: seen on arrival, gone once someone is in — pinning would nag Wanderers permanently.
+**Reasoning (Nick's call).** While §3.3 stays live, arrivals here are disproportionately strangers, and the room offered them nothing reachable without tapping the screen, waiting for a keyboard and typing six characters. Bracketed rather than filled so it reads as a terminal token, not a marketing CTA. It sits in the scroll flow rather than pinned: seen on arrival, gone once someone is in — pinning would nag regulars permanently.
 
 **The cost, recorded so it is not lost:** the most prominent action in a room whose stated metric is duration and return is now an **exit**. That tension was accepted deliberately, and it is the second reason §3.3 is worth fixing at the source — the button is triage for a routing defect, and its justification weakens the moment Instagram stops pointing here.
 

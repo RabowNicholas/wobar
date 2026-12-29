@@ -44,7 +44,7 @@ A listener hears it once. **A fan returns.** That return is the only test, and i
 
 **A fan is not a follower.** A follow costs one tap and predicts nothing — 400 Instagram followers and 22 monthly listeners is the proof standing in the vault.
 
-**Fan ≠ Wanderer.** [[reference/WOBAR_WORLD]]'s **Wanderer** is a member of the Ether — someone who crossed the threshold deliberately. The ladder is **listener → fan → Wanderer**, and each rung is smaller than the last. Most fans never become Wanderers, and that is correct.
+**The ladder is listener → fan → super fan**, and each rung is smaller than the last. Most fans never become super fans, and that is correct. *(The old brand called the top rung a Wanderer. That word is gone.)*
 
 ### §1.2 — What makes a return: duration, not reach
 
@@ -131,11 +131,11 @@ Funnels A–E all run on **rented land**. The owned layer is where a relationshi
 | | Job | Cost | Status |
 |---|---|---|---|
 | **Spotify follow** | **Scale.** Guaranteed Release Radar *eligibility* every release — a compounding floor. **Not** guaranteed delivery: one slot in a 30-track weekly playlist shared with every artist they follow | free | **unused — the CTA doesn't ask for it** |
-| **SMS — the Mirror** | **Depth.** 1:1, uncontested, and the only channel with a reply path. Carries unreleased music and functions as a taste-bar instrument | ~$50/mo + 10DLC | **un-parked 2026-07-27**, blocked on carrier approval |
+| **SMS list** | **Depth.** 1:1, uncontested, and the only channel with a reply path. Carries unreleased music and functions as a taste-bar instrument | ~$50/mo + 10DLC | **waiting.** Nick will bring it back with a new keyword once the project is being pushed hard (2026-12-29) |
 
 Not substitutes. At 26 monthly listeners the Spotify floor is guaranteed and effectively empty — it compounds *later*. Depth is the layer that does anything this year.
 
-**Acquisition model for the Mirror:** the door lives quietly in existing copy; searchers find it, everyone else is invited personally. **~40 right people, not volume.** Passive placement is texture; personal invitation is the mechanism — see [[working/MIRROR_THRESHOLD_SPEC]] §0 (door copy locked there, not here).
+**How people join, when it returns:** a quiet mention in existing copy, and personal invitations for everyone else. **~40 right people, not volume.** Old technical notes: `archive/brand_v2/OLD_MIRROR_THRESHOLD_SPEC.md`.
 
 ---
 

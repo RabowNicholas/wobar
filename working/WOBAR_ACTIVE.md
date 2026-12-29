@@ -1,6 +1,6 @@
 ---
 title: Wobar Active — current context
-version: 3.8 (+ Everyday — the first Blender full-song piece built with Claude, visual rules restructured — 2026-11-09; on top of v3.7's MAKYO — Act 3 original named, cover graded with the new Rust preset — 2026-11-03; on top of v3.6's skid — Act 4 original named, cover built in the macro mode, Purple preset first used — 2026-10-12; on top of v3.5's HOHLWEG track art — per-track macro material set opened, ATEM concept pivoted to "strips you down to your core" — 2026-08-28, reconciled into this line 2026-09-04 after a cross-machine sync gap; on top of v3.4's HOHLWEG cover — the composite system's first build, confirmed as brand visual direction — 2026-08-20; + landscape footage sourcing thread opened — 2026-08-22; + first SAMPLES I'LL NEVER GET CLEARED cover in production, two named grade presets, brand-checked — 2026-08-27; + Brand Foundation rebuilt via the Chris Alba lens, WOBAR.lite formalized as the first Era, Obscura retired, Terminal Rebuild's dead code removed and raw event logging shipped live, a silent DB-client bug found and fixed — 2026-09-01)
+version: 4.0 (brand v3 applied across the vault)
 last_updated: 2026-12-29
 status: live
 scope: The current state of every live thread — what it is, where it stands, and what is genuinely unresolved. **Context, not a task tracker.** Nick tracks his own work; this file exists so a session can start already knowing the state of the world. Decisions and their reasoning live in the governing docs; history lives in git and [[working/WOBAR_SESSION_LOG]].
@@ -22,7 +22,7 @@ Retired threads move to [[working/WOBAR_CLOSED]], which is worth reading — it 
 
 **A local presence and a skill set, not an audience.** Those numbers are the arithmetic of the inputs, not underperformance — this is a cold start, and it needs the opposite response to a conversion problem. Baselines owned by [[working/WOBAR_GROWTH_PLAN]].
 
-**Assets that are rare at this stage:** Flow State (Nick is on the *buying* side — he books DJs) · a working AV practice — **Blender primary since 2026-11-07** (two full-song audio-locked pieces, a verified parts kit), TouchDesigner secondary · `wobar.music`, live and the strongest expression of the world anywhere.
+**Assets that are rare at this stage:** Flow State (Nick is on the *buying* side — he books DJs) · a working AV practice — **Blender primary since 2026-11-07** (two full-song audio-locked pieces, a verified parts kit), TouchDesigner secondary · `wobar.music`, live, still carrying old-brand content.
 
 ---
 
@@ -85,7 +85,7 @@ Retired threads move to [[working/WOBAR_CLOSED]], which is worth reading — it 
 ### Goal Re-Specification — settled 2026-07-30
 **State: the doc work is done.** [[working/WOBAR_ROADMAP]] §1 is governing: **"12 months: people who come back."** A listener hears it once, a fan returns — the same test locally (a second night) and online (a repeat listen). Local and online are one goal with two expressions.
 
-Written with it: **§1.1** what a fan is (returns → seeks it out → passes it on; **fan ≠ follower**; ladder **listener → fan → Wanderer**) · **§1.2** duration not reach · **§5** the return measures · **[[working/WOBAR_SURFACES]] §1.5** the duration axis.
+Written with it: **§1.1** what a fan is (returns → seeks it out → passes it on; **fan ≠ follower**; ladder **listener → fan → super fan**) · **§1.2** duration not reach · **§5** the return measures · **[[working/WOBAR_SURFACES]] §1.5** the duration axis.
 
 **Unexploited and free, none ever used:** Spotify listener segments (closest thing to a return counter that exists — ⚠ exact field names unverified) · asking the room at Flow State who came for Wobar · the Spotify editorial pitch, one per release · Beatport distribution · two verified-open label doors, **Deadbeats** (`bit.ly/Demos4Deadbeats`, four fields) and **Jadū Dala** (`jadudala@gmail.com`, private links).
 
@@ -210,34 +210,24 @@ Belief 1 varies **time** (8 bars → set → career); belief 2 varies **surface*
 
 **True-peak measurements (2026-11-09, ffmpeg ebur128):** the clip-to-zero bounces (still_tippin flip, palm_trees flip) read **0.0 sample / +2.1 dBTP at about −8.6 to −9.1 LUFS-I**. The old-chain HOHLWEG master read −1.0 / −1.0 at −10.1. Encoding the still_tippin bounce raised decoded peaks to: AAC 256 +3.8, Opus 128 +3.4, Vorbis q9 +2.2, MP3 320 +2.3 dBTP. Pulling it down 2.5 dB before the AAC encode left 26 overs instead of ~32k. If a player clamps the AAC at 0, what gets cut off sits about 48 dB below the music, on the transients. Whether that's audible in an already-clipped mix is untested. Listening files are in that day's session scratchpad and are not kept. Rips of reference tracks (WRAZ & Substance *Nostromo*, Tape B *Purple Swag* flip) decode at +4.3–4.5 dBTP, −8.8 and −6.1 LUFS. They're lossy rips, so this doesn't show the original master's true peak, only that the scene ships hot.
 
-### Mirror Threshold — the SMS door into the Ether
-**State: spec complete, build not started, blocked on 10DLC** — days-to-weeks of carrier approval, and no door copy works without a number.
+### SMS list — waiting
+**State: not running.** Nick will bring it back with a new keyword once the project is being pushed hard. "Not a big deal at all" (2026-12-29).
 
-**Decided and locked** (`MIRROR_THRESHOLD_SPEC`): **Twilio SMS**, plain — RCS and iMessage-blue ruled out (no A2P blue-bubble API; RCS renders green and reads corporate; Sendblue/LoopMessage carry Apple-ToS ban risk). Local **10DLC long code**. Intentions **stored and sacred** — pinned per thread, never marketing. Automate **only** the two door replies plus STOP/HELP; everything past the door is human. Cost <$50/mo. Stack: Next.js / Neon / Vercel.
-
-**The backbone already exists** in `wobar-landing-page` — `subscribers` + `messages` tables, `api/sms/inbound`, `api/subscribe`, `api/admin/broadcast`, `/admin` inbox, `jose` auth. The real delta is the intention state machine (`state`, `intention`, `crossed_at`) plus ritual copy, not the from-scratch spec code.
-
-**Design note worth keeping:** a `source` field (`invited` | `found`) is one column and the only way to ever tell whether passive placement works. Per spec §0 the two must not be confused. **Acquisition is ~40 right people, invited personally — not volume.**
-
-⚠ **It is specified and not deployed** — verified 2026-08-07. `lib/db/schema.sql` is `subscribers(id, phone, opted_in, opted_out_at, created_at)`; there is no `source` column and no analytics anywhere in the project. [[working/WOBAR_SURFACES]] §6 had read this design note as a built field and named `found` its one real metric — **so the single measure that section rests on has no instrument.** The column has to land *with* the Mirror build; added afterwards it cannot backfill the people it was meant to distinguish.
-
-**2026-09-01 — the backbone claim above is now actually true, not just written.** `lib/db/index.ts`'s `sql` client was silently broken since it was written (see Terminal Rebuild thread) — `subscribers`/`messages` would have thrown on first real use. Fixed and verified against a live database for the first time. Still blocked on 10DLC, same as before — just no longer *also* blocked by an undiscovered code bug underneath it.
-
-The Mirror is the `mirror` path inside the Terminal, discovered by wandering.
+**What still holds for then:** plain Twilio SMS on a local 10DLC number, which needs days to weeks of carrier approval, under $50 a month. The backbone is in `wobar-landing-page` (`subscribers` and `messages` tables, the inbound and broadcast routes, the `/admin` inbox), and its database client was fixed and verified 2026-09-01. A `source` column (`invited` or `found`) has to be added with the build, not after. Old spec: `archive/brand_v2/OLD_MIRROR_THRESHOLD_SPEC.md`. Its name, door copy and ritual are void.
 
 ### Terminal Rebuild — wobar.music
-**State: LIVE and public.** Verified in-browser 2026-07-27 — the mark in glowing broken circles, true black, CRT scanlines, the daemon typing in register. Three vault docs had said parked/not-started; they were wrong. **Vector-void is shipped, not merely locked.**
+**State: LIVE and public.** Verified in-browser 2026-07-27 — the mark in glowing broken circles, true black, CRT scanlines, the daemon typing. **⚠ Built for the old brand:** the content and part of the look predate v3.
 
 **2026-08-07 — `listen` promoted to the primary action.** The arrival-to-music path now completes without a keyboard, and SoundCloud leads the platform order. Deployed to production from `main` (`9c03a45`). Reasoning, the prohibition it was checked against, and the cost accepted are in [[working/WOBAR_SURFACES]] §6.
 
-**Form** (`WEB_HOME_SPEC`): the site *is* the Ether made visible, built as an early-RPG terminal you type into — wandering as the literal interaction. Renders the void without depicting the sacred center (§8). Paths: `passages` / `listen` / `wander`+`lore` / `mirror` / `offer`. Guide is **the daemon** — Unix daemon + Socratic *daimonion*, guides by deflection, wayfinder not guru.
+**Form:** a terminal you type into, run by the daemon. Target look and rules: [[working/WEB_HOME_SPEC]].
 
-**Hard rail:** the daemon's AI **routes and selects from an authored bank, never free-generates.** Free generation breaks Law 0 and the anti-guru rail. Bank lives in `WOBAR_COPY` §daemon. **Held in the deployed code** — the bank is static arrays and there is no model call anywhere in the terminal.
+**Hard rail:** the daemon's lines are written by hand. If AI is ever added, it picks from the bank and never writes live. The deployed code holds to this: static arrays, no model call.
 
 **What is actually built — audited 2026-08-07 against `9c03a45`, replacing "unknown".**
 Live paths: `menu` (aliases `help`/`?`/`look`/`ls`) · `listen` · `poem` · `wander` (alias `lore`) · `clear`, plus a 9-entry deflection bank matched as substrings, first hit wins, with the broad matchers ordered last. **`mirror` is authored but disabled in code** — the copy is intact in `components/terminal/daemon.ts`, the command case and sub-mode are commented out pending the door. **`offer` does not exist.**
 
-**Content is hardcoded, not Sanity, by decision recorded in the file itself** — `components/terminal/content.ts` declares itself the source of truth and carries append instructions. The 30-fragment wander pool **is** loaded; it was never going to Sanity. Three poems are in and Nick-authored (`blind`, `standing dead`, `two trees`) — note these carry no `ep`, so whether any of them is *the Passage* in the EP-sealing sense is a separate question this does not close.
+**Content is hardcoded, not Sanity, by decision recorded in the file itself** — `components/terminal/content.ts` declares itself the source of truth and carries append instructions. The 30-fragment wander pool **is** loaded; it was never going to Sanity. Three poems are in and Nick-authored (`blind`, `standing dead`, `two trees`) — note these carry no `ep`, and whether they stay under v3 is Nick's call.
 
 **Structure is flat and holds no state** — finite bank, `Math.random()` with replacement, no persistence. The duration property is designed for and not built; the arithmetic and the strategic consequence are in [[working/WOBAR_SURFACES]] §6.
 
@@ -249,42 +239,34 @@ Live paths: `menu` (aliases `help`/`?`/`look`/`ls`) · `listen` · `poem` · `wa
 
 **Neon is live, linked, and deployed** — previously unconfigured. `DATABASE_URL` set in both `.env.local` and Vercel production env. `neon.ts` config-as-code in place (`@neon/config`, starter branch policy — 7-day auto-expiry on non-default branches). Committed (`d233f6c`), pushed, deployed, verified.
 
-**Open:** offering length/format limits · naming the terminal/world as a whole · whether the flat structure gets built into something duration actually pays off in, and when · **the deployed wander pool has fragments built around beliefs that no longer exist (see Brand Foundation thread below) and none yet for the two new ones.**
+**Open:** offering length/format limits · naming the terminal/world as a whole · whether the flat structure gets built into something duration actually pays off in, and when · **the 30 live wander fragments were written for the old beliefs, and all of those are gone.** Separate repo.
 
 *(The `npm audit` findings and the three.js/GSAP/framer-motion dependency cleanup from today's work are archived, not tracked here — Nick's call.)*
 
-### World Doc — `WOBAR_WORLD.md` v0.7
-**State: teardown live, doc still draft.**
+### Brand Foundation — v3, applied 2026-12-29
+**State: [[reference/WOBAR_BRAND]] v3 is official and the vault's live docs match it.** Everything older is in `archive/brand_v2/`, marked deprecated. **Don't use it.**
 
-**§4 amended 2026-08-04 — facelessness is not the lead** (Nick: *"face always allowed. faceless isnt the lead."*). The amendment splits a claim the doc had fused: **the entity has no face** (cosmological, unchanged, carried by the mark and the music) versus **Nick's face is withheld** (lifted — never load-bearing, inherited from the mask-act comps). Wobar is out of the Sleep Token / Ghost category. §7's *"every threshold is faceless"* is a different word — a line into the world, never "text Nick" — and survives untouched.
+Music and visuals you get lost in, phosphor green on black, hardware and code, a broken-machine sound in mixes that flow.
 
-**The rail that replaces it, because the old rule did an unnamed job:** facelessness kept the personality vector out for free. **A face in frame is permitted; a personality being sold is not.** The CUTDWN failure mode (*"they saw me as a content creator"*) is now reachable and has to be refused deliberately each time.
-
-**Lexicon locked:** **Mirror** (one thing, mirrors-all-the-way-in) · **seeing** (the act of entering) · **Wanderer** (member) · **the Ether** (the *interior* — web home + SMS are two ways in, not the SMS list) · **glimpses** (list content). **The mark = two broken circles**, the faceless face. **The Passage** = the written body per Portal EP.
-
-**Cosmology:** the entity is a two-axis vertical — timeless self × all-possibility self. The **entity's** facelessness is over-determined — but that is a fact about Wobar, not a rule about Nick: **a face in frame is allowed as of 2026-08-04** ([[reference/WOBAR_WORLD]] §4). Void poems are a translation layer, POV Wobar→down→all of us, under figurative-licence and empower-never-instruct guardrails. §8 is the anti-guru rail.
-
-**Open:** §1 ground-truth placement (in-file vs Nick-eyes-only, now the cosmology is deeper) · the first **void poem** and first **Passage**, both untested voice · when the doc leaves draft. ~~eras flagged as a mechanic and not formalised~~ **Formalized 2026-09-01 — WOBAR.lite is the first era; Obscura retired into it. See working/WOBAR_LITE.md and working/WOBAR_BRAND_AUDIT.md.**
-
-### Brand Foundation — replaced whole, 2026-12-29
-**State: [[reference/WOBAR_BRAND]] v3.0 is official. The docs built on the old brand are not rewritten yet.**
-
-Music and visuals you get lost in, phosphor green on black, hardware and code, a broken-machine sound in mixes that flow. Portal, mirror, shadow work as a message, the three versions and purple are out. [[working/WOBAR_BRAND_AUDIT]] explains the version this replaced.
+**Still on the old brand, outside this repo:**
+- **wobar.music:** wander fragments, and parts of the look.
+- **The live SoundCloud set series, `Portal // 001–003`.** Needs a new name.
+- **Live bios and banners.** Last checked 2026-08-07, when the YouTube banner was still purple.
+- **Installed skill copies on Nick's machines** (`wobar-brand-check`, `wobar-td-coach`, `wobar-wander-writer`, `serum2-sound-design`) until they're replaced.
 
 **Open:**
-- **Six docs still teach the old brand:** WORLD, GRAMMAR, COPY, FRAMEWORK, EMOTIONAL_REGISTER, VISUAL_RESET. Each carries a note that v3 wins.
-- **Three more hold purple-led palettes or old-brand checks, with no note:** WOBAR_TD_REFERENCE §4, WOBAR_GLSL_PATTERNS, and the `wobar-brand-check` skill.
-- **Live wander fragments** on wobar.music were written for the old beliefs. Separate repo.
+- The exact green. No hex is picked.
+- Whether the mark in green becomes the one repeated image for the brand.
 - **Nature made of circuitry.** Nick loves the idea but wants to prove it out first: it reads as more world-based than his music, which is more experimental.
 
 ### WOBAR.lite — the first formalized Era
-**State: defined, working, not locked.** [[working/WOBAR_LITE]] — the softer, more emotional side of the project: Acts 1 and 5 of the 5-Act framework, isolated, without the confrontational middle. 80–120 BPM, organic instead of hypnotic and structured. Same audience as core Wobar, different room/night. The enemy still applies — Nick's own words, "actually the reason for this to exist."
+**State: defined, working, not locked.** [[working/WOBAR_LITE]] — the softer, more emotional side of the project: Acts 1 and 5 of the 5-Act framework, isolated, without the confrontational middle. 80–120 BPM, organic instead of hypnotic and structured. Same audience as core Wobar, different room/night. Rushed tension and release is still what it avoids — Nick's own words, "actually the reason for this to exist."
 
-**Evolved from, and retires, Obscura.** `reference/WOBAR_OBSCURA.md` — a fully-designed, never-built, Act-5-only hypnotic installation — is retired ("it was all abstract with no real action"). Kept on disk for parts, not deleted; full narrative in [[working/WOBAR_CLOSED]]. This is also the first real instance of the **Eras** mechanic, parked in `WORLD.md` §7.5 since before Obscura existed.
+**Evolved from, and retires, Obscura.** `archive/brand_v2/OLD_WOBAR_OBSCURA.md` — a fully-designed, never-built, Act-5-only hypnotic installation — is retired ("it was all abstract with no real action"). Kept on disk for parts, not deleted; full narrative in [[working/WOBAR_CLOSED]].
 
 **Not yet in production** — currently a DJ/curation identity, a separate wordmark (stacked/unstacked, black/white — already exists as an asset) for flyers and booking. Reference sounds: Skysha, Mfinity, Contra, Chimera.
 
-**Open:** full visual system beyond the wordmark · whether the nine beliefs need era-specific emphasis or just carry over as-is · first real booking as WOBAR.lite · production timeline.
+**Open:** full visual system beyond the wordmark · how much of brand v3 carries into something this soft · first real booking as WOBAR.lite · production timeline.
 
 *(Correction, 2026-09-01: an earlier pass here logged "WOBAR.light" as a second, separate, still-undecided wordmark. It isn't — the asset files are consistently `wobar-lite-*`; "light" was a one-time typo in a message that got corrected to "lite" shortly after. There is one wordmark, not two. Confirmed by Nick — "wobar.light should not exist.")*
 
@@ -345,9 +327,9 @@ Music and visuals you get lost in, phosphor green on black, hardware and code, a
 ### Stage Look — the costume test, opened 2026-10-05
 **State: direction set, nothing built.** [[working/WOBAR_STAGE_LOOK]] governs.
 
-The costume test was never run — the 2026-09-01 audit skipped it on facelessness, a rule WORLD §4 had already lifted for Nick. **The base look (hair, baggy cargos, boots, big tee) is authentic but not iconic**; the signature is a **~10cm chest piece: aged metal plate, the mark cut through as slots, warm LED behind, leather cord worn high.** Hair down on stage, light top, uniform stops varying. Warm light is the hard line against reading as an arc reactor.
+The costume test was never run — the 2026-09-01 audit skipped it on facelessness, a rule already lifted for Nick. **The base look (hair, baggy cargos, boots, big tee) is authentic but not iconic**; the signature is a **~10cm chest piece: aged metal plate, the mark cut through as slots, LED behind, leather cord worn high.** Hair down on stage, light top, uniform stops varying. Brand v3 points to phosphor green light instead of amber. **Proposed, not confirmed.**
 
-**Open:** material (verdigris copper + clean face leading, not locked) · amber vs bone · no prototype yet — v0 is a commission from a light-up-logo-pendant maker · fan pendant (mic-reactive) is gated on audience.
+**Open:** material (verdigris copper + clean face leading, not locked) · green or amber light · no prototype yet — v0 is a commission from a light-up-logo-pendant maker · fan pendant (mic-reactive) is gated on audience.
 
 ### Explore landscape video sources
 **State: not started.** [[working/RESEARCH_LANDSCAPE_FOOTAGE_SOURCES]] holds a general market survey — highest-quality places to license or find empty-world/landscape footage (not wildlife), tiered from curated cinematic agencies (Filmsupply, individual timelapse artists) down through subscription marketplaces to free and public-domain sources, with pricing. **Deliberately general** — not filtered through the Act framework or curated to any specific Wobar use.
@@ -407,7 +389,9 @@ The costume test was never run — the 2026-09-01 audit skipped it on facelessne
 **Browser practicalities:** the crawling tab must stay in front (background tabs throttle to ~1/min); the Mac sleeping stalled the first re-run for 3 hours, so run `caffeinate`; Chrome allows one automatic download per site until Nick allows more (Spotify is now allowed); batches land as `~/Downloads/acf_*.json` and `scripts/collect.py` moves them into `raw/` (run it without `python -I`, it imports `config`).
 
 ### Inside vs outside — stage visuals and release art as two views of one world
-**State: exploratory, deliberately not written into doctrine (Nick, 2026-10-05: "just toying around with this idea").** Release art is the **outside** view: one wireframe form in a real place, inviting people in (HOHLWEG). Stage visuals and Spotify Canvas are the **inside** view: the form grows into the whole field, hypnotic and disorienting, psychedelic as a *feeling*, not as color. Progression: cover = the tear held small · flyer = the tear opening · show = fully inside. The physical room and the sub do the tethering that photoreal ground does in a frame, which is why the stage can go more abstract without breaking NO ESCAPE.
+**⚠ Predates brand v3.** The wireframe look here is replaced by hardware in phosphor green. The outside checklist is rewritten; the VJ brief and its PDF still describe the old look, so don't send them again as they are. Whether the inside/outside idea survives is open.
+
+**State: exploratory, deliberately not written into doctrine (Nick, 2026-10-05: "just toying around with this idea").** Release art is the **outside** view: one wireframe form in a real place, inviting people in (HOHLWEG). Stage visuals and Spotify Canvas are the **inside** view: the form grows into the whole field, hypnotic and disorienting, psychedelic as a *feeling*, not as color. Progression: cover = the tear held small · flyer = the tear opening · show = fully inside. The physical room and the sub do the tethering that photoreal ground does in a frame, which is why the stage can go more abstract.
 
 **Outside:** [[working/WOBAR_OUTSIDE_CHECKLIST]], a pass/fail checklist for covers + flyers, draft, never run against a real piece.
 **Inside:** [[working/WOBAR_STAGE_LOOPS_BRIEF]], a phase-1 brief for a VJ: four rendered loops, one per energy tier, 16 bars at 140, composed to survive any crop, parameters exposed so it can become a real-time system later. The VJ works in Blender; the brief deliberately names no software. The three references are **his own pieces** (IG `kaydn_the_asian`), credited as such in the brief. The long-run goal is a collaborator who buys into the project, not a vendor; the brief signals the door is open without naming terms. Budget and timing are settled in person, before any work starts. **Sent-ready as `working/WOBAR_World_Visuals.pdf`**, to go alongside the HOHLWEG release packet.

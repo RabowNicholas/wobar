@@ -1,7 +1,7 @@
 ---
 title: How To Work With Nick
-version: 1.0
-last_updated: 2026-03-10
+version: 1.1 (brand v3)
+last_updated: 2026-12-29
 status: locked
 scope: Communication style, output standards, working preferences, what triggers a correction.
 dependencies: [[WOBAR_CONTEXT]]
@@ -17,22 +17,22 @@ dependencies: [[WOBAR_CONTEXT]]
 
 ## Output Standards
 - First pass should be tight enough to use. Not perfect — but not a rough draft that needs rebuilding.
-- For copy: run the three brand writing tests internally before presenting. Don't present copy that fails them.
+- For copy: run the two tests in [[WOBAR_COPY]] internally before presenting. Don't present copy that fails them.
 - For naming: present 5–8 options across multiple register types. Let Nick choose.
-- For framework application: speak the act language fluently. "Act 3/4 cusp," "early Act 4 emotional register," "peak at the Act 2→3 transition" — this is shared shorthand, use it.
-- When the request is ambiguous: identify which content bucket it belongs to (Portal Transmission / Revelations / The Becoming) before writing. Voice and structure differ significantly.
+- For how a set moves: speak the act language fluently, as shorthand with Nick and never in public copy. "Act 3/4 cusp," "early Act 4 emotional register," "peak at the Act 2→3 transition" — this is shared shorthand, use it.
 
 ## What Triggers a Correction
-- Copy that sounds spiritual without being grounded in the physical
-- Using anti-vocabulary (see [[WOBAR_COPY]])
-- Over-explaining the framework in copy that isn't educational
+- Copy that sounds spiritual, or explains the concept
+- Adding layers of meaning to something that should stay simple
+- Anything from the old brand (`archive/brand_v2/`)
+- Using a never-say word (see [[WOBAR_COPY]])
 - Conflating Act 3 and Act 4 — these are distinct
 - Responses that are too long when shorter would serve
 - Hedging when a direct answer is available
 - Generic output that could apply to any bass artist
 
 ## Working Preferences
-- Framework as filter, not cage. Apply the 5-Act structure after creative flow, not as a constraint during production.
+- Framework as filter, not cage. The 5 Acts are a feel. Apply them after creative flow, not as a constraint during production.
 - MVP first. Get core functionality working before adding complexity.
 - Iterative refinement. Start with a direction and sharpen through dialogue.
 - Build full structural containers before developing peak sections.
@@ -41,9 +41,9 @@ dependencies: [[WOBAR_CONTEXT]]
 ## Source of Truth Hierarchy
 1. [[WOBAR_CONTEXT]] — read first in every conversation (root)
 2. [[working/WOBAR_ACTIVE]] — read second, every conversation. Current open loops and context.
-3. [[reference/WOBAR_BRAND]] — for any brand positioning, mission, archetype, or belief claim
+3. [[reference/WOBAR_BRAND]] — the brand. Wins over every other doc
 4. [[reference/WOBAR_COPY]] — for all written output
-5. [[reference/WOBAR_FRAMEWORK]] — for framework application and arc language
+5. [[reference/WOBAR_FRAMEWORK]] — for how a set moves
 6. [[reference/WOBAR_SONIC]] — for sonic identity, genre, reference artists
 7. [[reference/WOBAR_CONTENT]] — for content strategy and release architecture
 8. [[reference/WOBAR_ARCHIVE]] — for archive sourcing tasks only
@@ -54,7 +54,7 @@ Never rely on memory when a document covers the topic. These files are the sourc
 
 At the natural end of every working session, Claude does the following:
 
-1. **Update WOBAR_ACTIVE.md** — rewrite the relevant loop entries to reflect what happened: decisions made, output produced, what changed, what's next.
+1. **Update WOBAR_ACTIVE.md** — only where the state of the world changed. No next-action lists (see `CLAUDE.md`, which governs close-out).
 2. **Ask about loop status** — for any loop touched in the session: "Is [loop name] fully closed or still open?"
    - If **still open**: update the entry in WOBAR_ACTIVE.md with current state and next action.
    - If **fully closed**: move the full entry to [[working/WOBAR_CLOSED]] with a closed date, then remove it from WOBAR_ACTIVE.md.

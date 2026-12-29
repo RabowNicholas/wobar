@@ -2,10 +2,13 @@
 title: Mirror Threshold — Build Spec
 version: 0.2 (+ §0 acquisition model, door copy locked, unreleased-music format 2026-07-27)
 last_updated: 2026-07-27
-status: live — build spec; stack-agnostic core + Twilio specifics. Integration layer TBD once app stack confirmed.
+status: DEPRECATED 2026-12-29 — do not use
 scope: The technical build for the Mirror Threshold — the SMS door from the seen world into the Ether. Twilio SMS backbone, hosted inside Nick's existing app. Grounds on WOBAR_WORLD §7 (the door, the Ether, glimpses, void poems).
 dependencies: [[reference/WOBAR_WORLD]], [[reference/WOBAR_COPY]]
 ---
+
+> # ⛔ DEPRECATED — DO NOT USE
+> Old Wobar brand, replaced 2026-12-29 by `reference/WOBAR_BRAND.md` v3. Nothing here is a current rule: not the look, the words, the beliefs or the checks. Kept only so past decisions can be looked up. Any "locked", "governing" or "live" below is void.
 
 # MIRROR THRESHOLD — BUILD SPEC
 

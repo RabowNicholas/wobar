@@ -1,7 +1,11 @@
 ---
-name: wobar-wander-writer
-description: "Write new wander fragments (Mode B lore — the terminal's `wander`/`lore` path). Use this skill whenever Nick says 'write a wander fragment', 'new wander entry', 'add to the wander pool', 'add a lore fragment', 'wander line', or asks to grow the LORE array in the terminal. Not for the Passages (Mode A, Nick-authored narrative void poems) and not for journal/glimpse copy (MID register) — this skill is Mode B only: short belief-mirror fragments, generatable brand copy. Runs the locked writing process from reference/WOBAR_COPY.md against the live LORE pool in the wobar-landing-page repo to draft and kill-test candidates, then runs a mandatory one-round-minimum workshop/back-and-forth on Nick's pick before appending anything — a first 'I like it' is never treated as a lock."
+old_name: wobar-wander-writer
+description: "DEPRECATED. Old-brand skill, do not run."
+status: DEPRECATED 2026-12-29 — do not use
 ---
+
+> # ⛔ DEPRECATED — DO NOT USE
+> Old Wobar brand, replaced 2026-12-29 by `reference/WOBAR_BRAND.md` v3. Nothing here is a current rule: not the look, the words, the beliefs or the checks. Kept only so past decisions can be looked up. Any "locked", "governing" or "live" below is void.
 
 # WOBAR Wander Fragment Writer
 

@@ -1,10 +1,10 @@
 ---
 title: Wobar Sonic Identity
-version: 1.9 (+ mastering posture rewritten for clip-to-zero 2026-11-03; + "deep dubstep" is room-wrong as well as register-wrong 2026-08-06; + En:vy corrected to D&B 2026-08-04; + mastering posture 2026-08-01; six-register table; genre positioning + anti-references reconciled; mutable state removed — catalog + cadence 2026-07-27)
-last_updated: 2026-11-03
+version: 2.0 (sound description rewritten for brand v3; register table, genre positioning and mastering unchanged)
+last_updated: 2026-12-29
 status: locked
 scope: Sonic identity, reference artists, anti-references, genre positioning, mastering posture.
-dependencies: [[WOBAR_GRAMMAR]], [[WOBAR_WORLD]], [[WOBAR_BRAND]], [[WOBAR_FRAMEWORK]]
+dependencies: [[reference/WOBAR_BRAND]], [[reference/WOBAR_FRAMEWORK]]
 ---
 
 # WOBAR SONIC IDENTITY
@@ -18,22 +18,19 @@ dependencies: [[WOBAR_GRAMMAR]], [[WOBAR_WORLD]], [[WOBAR_BRAND]], [[WOBAR_FRAME
 >
 > **The set is a target architecture, not a taste snapshot** (Nick, 2026-07-27) — the reference tracks mark slots he is progressively filling with his own originals, and he writes against them. That is why the register table doubles as the writing-reference library, and why the weightings are *targets* rather than a measurement of the released catalogue.
 
-> **Derives from `[[WOBAR_GRAMMAR]]`.** The sound is one surface of one world (with
-> image and word). The grammar's laws render here as: **Law 0** (ground it, let depth
-> emerge, never reach → sub+space not maximalist; "reveals what you've been holding,"
-> never dictates the feeling; earned peaks, never faked spectacle) · **void + one
-> element** (space + one heavy sub) · **the element is a mirror** ("does it point
-> inward") · **the three-version engine in sound** (below). The audio was always
-> closest to the world — this file just names it against the shared root.
-
 ## The Wobar Sound
-Psychedelic because the sound always points inward. Experimental because the three versions decide what's needed — not genre convention. Bass is the constant vehicle because it reaches the body before the mind catches up.
 
-The only question that determines whether something is Wobar: **does it point inward.**
+**Weird and bouncy. A broken machine:** squelchy, sub-forward, super loose drums, weird funky fills. It's dubstep, so it's fun.
 
-Dark, wonky 140 is the dialect, not the test. Most Wobar music lives at 140 — sub-forward, halftime, sound-design-dense. The membership question never changes. Structurally proven live: Acts 1–4 can live inside the 140 band across its registers; Act 5 settles below it — pure integration, melting-type moments.
+**TILT is the blueprint.** It's Nick's favorite of his own songs and has had the best reaction.
 
-Heavy bass that serves the journey. Sometimes confrontational and disorienting. Sometimes emotional and cathartic. Always psychedelic: organic sound design, spatial movement, textures that evolve and breathe. Groove and danceability matter. The dance floor stays moving while the work happens.
+**The check is the brand's:** does it pull people in, or pull them out?
+
+Dark, wonky 140 is where most of it lives: sub-forward, halftime, sound-design-dense. Groove matters, and the dance floor keeps moving.
+
+**The mixes flow.** Long blends, in and out, several peaks, no choppiness. How a set moves: [[reference/WOBAR_FRAMEWORK]].
+
+**What to avoid is rushed tension and release:** settling for the easy drop because it works.
 
 ---
 
@@ -43,7 +40,7 @@ Heavy bass that serves the journey. Sometimes confrontational and disorienting. 
 
 - **Primary — dark / wonky 140.** Sub-forward, halftime, sound-design-dense, gritty. The centre of mass (29% alone, 45% with the rap-flip register). This is what "most Wobar music sounds like."
 - **Introduction layer — what a promoter or first-contact listener is told.** Lead with **"dark, wonky 140."** *"Deep dubstep"* is a **register-1/2 descriptor and should not be the default first-contact framing** — it was, and it is what put psy-bass comps in front of wonky-140 labels. Register-match the descriptor to the recipient (swap table in [[reference/WOBAR_COPY]] BIO TEMPLATES).
-- **The full arc, in order:** deep/hypnotic → deep-dubstep hinge → **dark/wonky 140** → rap-flip → dub pivot → psy-bass outro. Range beyond it when the act requires: drum & bass (Act 4 ceiling), midtempo/downtempo (Act 5 floor).
+- **The full arc, in order:** deep/hypnotic → deep-dubstep hinge → **dark/wonky 140** → rap-flip → dub pivot → psy-bass outro. Range beyond it when the set wants it: drum & bass at the top, midtempo/downtempo at the bottom.
 - **Never use "EDM" as a genre descriptor for Wobar.**
 
 > ### ⚠ Addition, 2026-08-06 — *"deep dubstep"* is also **room**-wrong, not only register-wrong
@@ -65,19 +62,6 @@ Heavy bass that serves the journey. Sometimes confrontational and disorienting. 
 > **The transferable rule: a genre word carries two payloads — what it says about the music,
 > and what it says about who is saying it.** This file's register table matches the first.
 > Only the second can make an accurate word the wrong one.
-
----
-
-## The Three Versions in Sound
-
-**The Wounded Version in Sound**
-Heavy, raw. Matches the state before asking it to move. Hypnotic grooves that hold rather than push. Dissonant textures that don't apologize. Angry frequencies that validate before they transform.
-
-**The Future Version in Sound**
-Melodic weight after heaviness. Philosophical samples as notes left by someone who already knows the way. West coast hip hop influence — conscious, joyful, grounded. Heavy AND pretty simultaneously.
-
-**The Present Version in Sound**
-The container — the sound design decisions, the structural arc, the sequencing. Doesn't resolve the tension between wounded and future. Makes space for both.
 
 ---
 
@@ -116,17 +100,17 @@ The container — the sound design decisions, the structural arc, the sequencing
 
 ### Retained from the previous version
 - **Tipper** — sound design mastery, space bass. A craft reference, not a positioning comp.
-- **Shpongle** — ceremonial textures, integration phases. Act 5 floor.
+- **Shpongle** — textures for the comedown end of a set.
 - **Act 3 texture refs:** Herbalistek · Kursa · G Jones.
 - **Shlump — struck.** Named as a primary comp for years; appears nowhere in the benchmark set.
 
 ---
 
 ## Anti-References
-- **Excision/Subtronics** — Too aggressive, no therapeutic arc
+- **Excision/Subtronics** — Too aggressive
 - **Skrillex/brostep** — Mid-range focused, lacks sub foundation
 - **Pure psytrance** — Wrong approach entirely
-- **"Healing" music without edge** — Wobar has teeth, not just vibes
+- **"Healing" music** — Wobar has teeth and isn't spiritual
 
 > **⚠ Anti-reference ≠ anti-label. Reconciled 2026-07-27.**
 > These are **sonic** calls about what Wobar's music does not sound like. They are **not** a target list for label submissions, and reading them that way would cost two of the better doors found in the 2026-07 research:
@@ -154,5 +138,5 @@ The container — the sound design decisions, the structural arc, the sequencing
 
 **Form, not schedule.** Cadence, release calendars and what is currently in flight are *mutable state* and live in the working docs — see [[working/WOBAR_GROWTH_PLAN]] §1 (authoritative on output rate) and [[working/WOBAR_ACTIVE]]. This section holds only what doesn't change.
 
-- **The Portal EP is the unit** — 5-song complete journeys mapping the full 5-Act Framework. The EP, not the single, is the compositional whole.
-- **Build the full structural container before developing peak sections.** Arc first, drops second.
+- **An EP moves like one piece.** No fixed track count and no act per track.
+- **Build the whole structure before the peak sections.** Shape first, drops second.

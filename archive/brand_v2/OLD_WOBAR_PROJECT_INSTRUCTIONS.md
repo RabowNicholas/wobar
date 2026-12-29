@@ -1,3 +1,6 @@
+> # ⛔ DEPRECATED — DO NOT USE
+> Old Wobar brand, replaced 2026-12-29 by `reference/WOBAR_BRAND.md` v3. Nothing here is a current rule: not the look, the words, the beliefs or the checks. Kept only so past decisions can be looked up. Any "locked", "governing" or "live" below is void.
+
 # Wobar Project Instructions
 
 > **DEPRECATED** — Superseded by `CLAUDE.md` (project root). Do not use this file as a reference. It reflects an earlier state of the system and has not been kept in sync.

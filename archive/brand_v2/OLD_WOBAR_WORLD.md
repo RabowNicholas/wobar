@@ -2,14 +2,14 @@
 title: Wobar World Mechanics
 version: 0.8 (web home = a terminal you wander, guided by the daemon; teardown ongoing) — §8 amended 2026-07-21 (the center may be shown, never explained) · §4 amended 2026-08-04 (facelessness is not the lead — a face is allowed in frame) · §9 scope note 2026-08-07 ("Portal" was NOT retired — the 2026-04-30 call was visual-lens only) · §4/§6/§9 touched 2026-09-01 (Chris Alba–lens audit: cross-reference notes on the Sage-toned voice vs. the archetype pair, synchronicity removed from §6 as a world-rule) · §7.5/§10 amended 2026-09-01 (Eras formalized — WOBAR.lite is the first era, Obscura retired into it — see working/WOBAR_BRAND_AUDIT.md)
 last_updated: 2026-09-01
-status: live — draft; promote toward locked once Nick tears it apart
+status: DEPRECATED 2026-12-29 — do not use
 scope: The under-the-hood architecture of the Wobar world — its ground truth, geography, engine, entity, listener, doctrine, sacred core, and lexicon. This is the skeleton beneath the visual skin. Every release, rollout, transmission, and door is built to be consistent with this file. Built off the locked belief system in WOBAR_BRAND.
 dependencies: [[WOBAR_BRAND]], [[WOBAR_COPY]], [[WOBAR_EMOTIONAL_REGISTER]], [[WOBAR_FRAMEWORK]]
 sources: World-building research pass 2026-07-02 (Sleep Token, Ghost, Tyler the Creator, Gorillaz/iamamiwhoami/BMTH, Of The Trees) + personal excavation interview with Nick (same date).
 ---
 
-> ### ⚠ WOBAR_BRAND v3 wins — 2026-12-29
-> This doc was built on the old brand and has not been rewritten yet. Where it disagrees with [[reference/WOBAR_BRAND]] v3, **v3 wins.** The portal, the mirror, the three versions, the doctrine and most of the lexicon are out.
+> # ⛔ DEPRECATED — DO NOT USE
+> Old Wobar brand, replaced 2026-12-29 by `reference/WOBAR_BRAND.md` v3. Nothing here is a current rule: not the look, the words, the beliefs or the checks. Kept only so past decisions can be looked up. Any "locked", "governing" or "live" below is void.
 
 # WOBAR WORLD MECHANICS
 

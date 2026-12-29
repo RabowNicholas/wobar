@@ -16,7 +16,7 @@ $ARGUMENTS
 1. Read `reference/WOBAR_TD_AGENT_RULES.md`
 2. Read the relevant section of `reference/WOBAR_TD_REFERENCE.md` for the visual primitive being built
 3. Read `reference/WOBAR_MOVE_SYSTEM.md` for move schema and network→comp mapping
-4. If act-specific, read `reference/WOBAR_FRAMEWORK.md`
+4. Read `working/WOBAR_VISUAL_RESET.md` for the current look, and `reference/WOBAR_FRAMEWORK.md` if the piece belongs to a part of a set. Never use `archive/brand_v2/`
 
 ## Determine Network Context
 

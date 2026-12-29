@@ -1,10 +1,10 @@
 ---
 title: Wobar YouTube Description System
-version: 1.1 (+ tags field split from identity copy 2026-08-06 — retrieval vs read)
-last_updated: 2026-08-06
+version: 1.2 (voice brought in line with brand v3)
+last_updated: 2026-12-29
 status: live — governing
-scope: How Wobar structures YouTube video descriptions (DJ sets, mixes, AV pieces) for discovery + conversion. Research-backed structure fused with the COPY voice stack. Utility floor + light register.
-dependencies: [[WOBAR_COPY]], [[WOBAR_BRAND]], [[WOBAR_EMOTIONAL_REGISTER]]
+scope: How Wobar structures YouTube video descriptions (DJ sets, mixes, AV pieces) for discovery + conversion. Research-backed structure plus the voice from COPY.
+dependencies: [[reference/WOBAR_COPY]], [[reference/WOBAR_BRAND]]
 sources:
   - sproutsocial.com/insights/youtube-descriptions
   - deanlong.io/blog/best-practices-for-youtube-video-seo
@@ -13,10 +13,8 @@ sources:
 
 # WOBAR YOUTUBE DESCRIPTION SYSTEM
 
-Descriptions are **utility floor** (logistics, links, metadata) wrapped around a
-**light-register** hook. Exempt from the full mirror principle; NOT exempt from Law 0.
-Clean, confident, no woo, no hype-spam. The outsider reads a moody bass set; the insider
-reads the descent. Dual-valid, but discovery comes first.
+Descriptions are mostly functional: logistics, links and metadata, with a short plain hook on top.
+Clean and confident, no hype spam, nothing about meaning. Being found comes first.
 
 ---
 
@@ -78,8 +76,8 @@ reads the descent. Dual-valid, but discovery comes first.
 
 ```
 [ABOVE FOLD — keyword hook + streaming link, ~150 chars, first line = title-consistent]
-[BODY — 2–4 sentences, light register (B/sensory), where/when recorded, the feel.
- Cosmology OUT. Grounded in sound + body + place. One plain identity line.]
+[BODY — 2–4 plain sentences: where and when it was recorded, how it sounds, how it
+ moves. No concept, no lore.]
 
 ━━━━━━━━━━━━━━━━━━━━
 TRACKLIST
@@ -100,15 +98,12 @@ Instagram → [LINK]
 
 ---
 
-## VOICE — inherit COPY, act-weighted
+## VOICE — from COPY
 
-- **Register:** LIGHT (temperature B / sensory, or A / wry) for the body; UTILITY for
-  links + tracklist. Never source/daemon register in a description.
-- **Act weather:** weight the hook to the set's dominant act (see EMOTIONAL_REGISTER).
-  A sunrise/Act-4→5 set leans release/exhale; an Act-2/3 set leans sinking/held.
-- **Anti-vocabulary applies** (plain register). No "good vibes," no "healing frequencies,"
-  no "🔥🔥 OUT NOW." Say what the set actually is and how it hits.
-- Run **THE BODY TEST** on the hook: at least one line grounded in the physical/sonic.
+- Plain, short, a little dry. Say what the set is and how it hits.
+- If the set flows for a long time without a break, say so. That's the strongest claim.
+- Never call it "trance", and no "good vibes", "healing frequencies" or "🔥🔥 OUT NOW".
+- At least one line about the actual sound.
 
 ---
 
@@ -120,4 +115,4 @@ Instagram → [LINK]
 - [ ] Links block after tracklist, streaming first
 - [ ] 3–5 hashtags at bottom, brand-aligned
 - [ ] 10–15 tags in the tags field
-- [ ] Body reads light register, cosmology out, Law 0 held, no hype-spam
+- [ ] Body is plain, explains no concept, no hype spam

@@ -4,8 +4,10 @@ version: 1.2 (+ ATEM added as the interlude between ABGRUND and GRUND, 2026-08-2
 last_updated: 2026-08-27
 status: live
 scope: The three-track EP — what each track is, where it sits on the 5-Act framework, the deliberate deviations, and the live-set dependency that completes it. Structure only. Per-track production lives in its own build file.
-dependencies: [[reference/WOBAR_FRAMEWORK]], [[reference/WOBAR_EMOTIONAL_REGISTER]], [[reference/WOBAR_BRAND]], [[working/ABGRUND_BUILD]]
+dependencies: [[reference/WOBAR_FRAMEWORK]], [[reference/WOBAR_BRAND]], [[working/ABGRUND_BUILD]]
 ---
+
+> **⚠ Written under the old brand.** The belief, portal, mirror and world language here records how this piece was made. It isn't a rule for new work: see [[reference/WOBAR_BRAND]]. Old docs it cites are in `archive/brand_v2/`.
 
 # HOHLWEG EP
 

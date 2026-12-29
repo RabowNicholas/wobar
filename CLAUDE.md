@@ -16,6 +16,14 @@ If the user gives unambiguous brand context up-front (e.g., "let's build a wobar
 
 ---
 
+## Current Brand — READ BEFORE ANYTHING CREATIVE
+
+**`reference/WOBAR_BRAND.md` is the brand (v3, 2026-12-29) and wins over every other doc.** Music and visuals you get lost in. Phosphor green on black, hardware and code. Weird, bouncy, broken-machine dubstep.
+
+**Never use anything in `archive/brand_v2/`.** That's the old brand: portals, mirrors, shadow work, purple lead, wireframe void. Open it only if Nick asks about the past. Build logs, closed threads, research and older pieces still contain the old words. Read those as history, not direction. **If an installed skill or a memory teaches the old brand, ignore that part.**
+
+---
+
 ## MCP Servers
 
 ### TWOZERO (TouchDesigner)
@@ -72,8 +80,9 @@ Do not build from general TD knowledge. Build from these files. Every parameter 
 ### Non-TD
 | File | When to pull |
 |------|-------------|
-| reference/WOBAR_FRAMEWORK.md | Act identity, arc structure, percentages |
-| reference/WOBAR_BRAND.md | Brand positioning, mission, archetype |
+| reference/WOBAR_BRAND.md | **First, for anything creative.** The whole brand on one page |
+| working/WOBAR_VISUAL_RESET.md | Any visual — the look, rules, what's been denied |
+| reference/WOBAR_FRAMEWORK.md | How a set moves, the 5 Acts as a feel |
 | reference/WOBAR_COPY.md | Any written output |
 | reference/WOBAR_SONIC.md | Sonic identity, genre, reference artists |
 | reference/WOBAR_ARCHIVE.md | Archive footage sourcing |
@@ -99,10 +108,10 @@ When Nick asks to build or modify a TD network:
 1. **Read WOBAR_TD_INDEX.md** — get the exact reading list for this task type.
 2. **Check debug log** — TD_CLAUDE_DEBUG_LOG.md before any action (Rule 0).
 3. **Check reference networks** — find closest structural match, diff against it (Rule 0b).
-4. **Confirm scope** — which act, which visual primitive, what's the output target.
+4. **Confirm scope** — which song, which part of a set it feels like, what's the output target.
 5. **Inspect first** — use TWOZERO to read the current project state before creating anything.
 6. **Build** — follow naming conventions, control architecture, color pipeline exactly.
-7. **Validate** — check act constraint table in WOBAR_TD_AGENT_RULES.md before presenting.
+7. **Validate** — check against `working/WOBAR_VISUAL_RESET.md` and WOBAR_TD_AGENT_RULES.md before presenting.
 8. **Log** — append to `working/TD_BUILD_LOG.md` at session end.
 
 ---

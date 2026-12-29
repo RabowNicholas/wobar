@@ -1,3 +1,6 @@
+> # ⛔ DEPRECATED — DO NOT USE
+> Old Wobar brand, replaced 2026-12-29 by `reference/WOBAR_BRAND.md` v3. Nothing here is a current rule: not the look, the words, the beliefs or the checks. Kept only so past decisions can be looked up. Any "locked", "governing" or "live" below is void.
+
 # WOBAR WEBSITE — PRODUCT REQUIREMENTS DOCUMENT
 Version 2.0 | March 2026 | Status: Ready for Development
 

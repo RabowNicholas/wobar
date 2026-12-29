@@ -6,6 +6,8 @@ status: live — v1 rendered, graded and exported (2026-10-17/18); second iterat
 scope: The creative design for the HOHLWEG continuous-push visualizer and the staged build, each stage ending at a stopping point where Nick looks and decides. Technique lives in [[working/BLENDER_COURSE]]; what Claude learned driving Blender lives in [[working/BLENDER_BUILD_LOG]]; EP structure lives in [[working/HOHLWEG_EP]]; visual doctrine in [[working/WOBAR_VISUAL_RESET]].
 ---
 
+> **⚠ Written under the old brand.** The belief, portal, mirror and world language here records how this piece was made. It isn't a rule for new work: see [[reference/WOBAR_BRAND]]. Old docs it cites are in `archive/brand_v2/`.
+
 # HOHLWEG VISUALIZER
 
 One unbroken camera push down a sunken lane at night, for the length of the EP. Photoreal and nearly dark; moonlight gives the base read; everything else is lit by wireframe forms inside the scene that fire from the music. The composite system (VISUAL_RESET §2.5) in motion.

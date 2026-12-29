@@ -26,7 +26,7 @@ The evidence: strangers and friends keep describing the sets, the visualizers an
 - **In:** long takes, loops, full sections, flowing mixes, one clean world, few or no words.
 - **Out:** explaining the concept, lore captions, personal essays, cutting to the drop.
 
-Nick can be in frame, at the controls, under green lights. He is not the subject, and he doesn't explain it.
+Nick can be in frame, at the controls, under green lights. He is not the subject, and he doesn't explain it. **A face is always allowed; a personality being sold is not** (Nick's 2026-08-04 call, carried over).
 
 ## The sound
 
@@ -70,8 +70,8 @@ the font file against `assets/brand/wobar-wordmark-white.png`).
 > those was ever the wordmark's face. The wordmark had been OCR A all along and the doc did
 > not say so; the only record was a line about the Stink Mode cover in WOBAR_ACTIVE. Nick,
 > 2026-10-15: *"ocr a should be used everywhere it makes sense."* The geometric-sans list is
-> void as a recommendation. `WOBAR_WEBSITE_PRD.md` specifies Futura PT throughout and is
-> stale on this point.
+> void as a recommendation. The old website spec
+> (now archived) specified Futura PT and is stale on this point.
 
 ## The words
 
@@ -106,6 +106,6 @@ Portal · mirror · shadow work as a message · anything spiritual or about the 
 
 ## Replaced
 
-v3 replaced v2.4 on 2026-12-29. The full old text: `git show 956286d:reference/WOBAR_BRAND.md`. Its North Star goals, origin story, audience and positioning, and texture rules were **not reviewed** in this rewrite. They were left out to keep this to what Nick actually said, not rejected. The register comps still live in [[reference/WOBAR_SONIC]].
+v3 replaced v2.4 on 2026-12-29. The old text is `archive/brand_v2/OLD_WOBAR_BRAND.md`. Its North Star goals, origin story, audience and positioning, and texture rules were **not reviewed** in this rewrite. They were left out to keep this to what Nick actually said, not rejected. The register comps still live in [[reference/WOBAR_SONIC]].
 
-WORLD, GRAMMAR, COPY, FRAMEWORK, EMOTIONAL_REGISTER and VISUAL_RESET were built on v2.4 and have not been rewritten yet. **Where any doc disagrees with this one, this one wins.**
+**The rest of the vault was brought in line the same day.** Everything from the old brand is in `archive/brand_v2/`, marked deprecated. **Don't use it.** Build logs, closed threads and research still hold old words as history. Where anything disagrees with this doc, this one wins.
